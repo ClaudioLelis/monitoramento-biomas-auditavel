@@ -1,0 +1,19 @@
+name: Melhoria
+description: Uma ideia, uma pergunta nova ou uma mudança.
+labels: ["tipo: melhoria"]
+body:
+  - type: textarea
+    attributes:
+      label: O que mudar e por quê
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Critérios de aceite
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Fora do escopo

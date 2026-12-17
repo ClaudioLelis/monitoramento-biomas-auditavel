@@ -1,0 +1,11 @@
+#!/bin/sh
+# Recusa push direto na main (Regra 4). O GitHub também bloqueia; aqui o aviso vem antes.
+# Ativar uma vez em cada clone:  git config core.hooksPath .githooks
+while read -r local_ref local_sha remote_ref remote_sha; do
+  if [ "$remote_ref" = "refs/heads/main" ]; then
+    echo "Push direto na main recusado (Regra 4)." >&2
+    echo "Crie uma branch N-descricao, envie a branch e abra um pull request." >&2
+    exit 1
+  fi
+done
+exit 0

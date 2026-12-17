@@ -1,0 +1,29 @@
+# Segredos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Dados baixados e resultados pesados: são gerados de novo pelos programas
+dados/
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.zip
+
+# QGIS, editores e sistema
+*.qgz~
+*.qgs~
+.vscode/
+.idea/
+.DS_Store
+
+# Anotações pessoais
+ESTUDO.md
