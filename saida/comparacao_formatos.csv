@@ -1,0 +1,5 @@
+regra,geojson,shapefile
+Contorno inválido,123,0
+Área calculada difere mais de 1% da declarada,669,0
+Sobreposição acima de 100 m²,3,0
+Registros com algum alerta,716,0

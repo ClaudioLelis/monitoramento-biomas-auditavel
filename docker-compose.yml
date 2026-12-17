@@ -1,0 +1,19 @@
+# Banco só para estudo: escuta apenas nesta máquina, na porta 5433 (a 5432 costuma estar ocupada).
+name: monitoramento-biomas-auditavel
+services:
+  banco:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_DB: biomas
+      POSTGRES_USER: estudo
+      POSTGRES_PASSWORD: estudo
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - dados_banco:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U estudo -d biomas"]
+      interval: 3s
+      retries: 30
+volumes:
+  dados_banco:

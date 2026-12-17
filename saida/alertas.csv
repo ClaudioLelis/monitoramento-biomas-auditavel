@@ -1,0 +1,717 @@
+origem,uuid,ano,area_declarada_ha,area_calculada_ha,alertas,motivos
+geojson,0027613a-7675-44ce-9fad-3e017e9a168f,2006,1.808,1.776,2,contorno inválido: Self-intersection[-43.6113 -21.6708]; área calculada difere 1.7% da declarada
+geojson,023c8b6d-1710-4ef3-8720-c7cb22b9ca3e,2004,2.081,2.124,2,contorno inválido: Self-intersection[-43.64679 -21.85902]; área calculada difere 2.1% da declarada
+geojson,0359e984-255b-496b-8810-8f4c274bc866,2004,1.333,1.255,2,contorno inválido: Self-intersection[-43.3863 -21.6594]; área calculada difere 5.9% da declarada
+geojson,0489d088-cbb5-4d3e-97d9-58dfd254786a,2006,4.123,4.06,2,contorno inválido: Self-intersection[-43.5319 -21.7685]; área calculada difere 1.5% da declarada
+geojson,062924f5-a234-45f3-8375-a5468e8da9b3,2006,2.602,2.521,2,contorno inválido: Ring Self-intersection[-43.5815 -21.667]; área calculada difere 3.1% da declarada
+geojson,06bc6081-c559-455d-864a-2e2549a28604,2018,5.648,5.575,2,contorno inválido: Ring Self-intersection[-43.6355 -21.6733]; área calculada difere 1.3% da declarada
+geojson,0c962493-f415-42d3-a53d-82b2d6d94741,2011,2.157,2.277,2,contorno inválido: Self-intersection[-43.652 -21.8952]; área calculada difere 5.6% da declarada
+geojson,104ae2ae-a21d-458f-9562-0ec5eb693850,2004,2.624,2.679,2,contorno inválido: Self-intersection[-43.3848 -21.8404]; área calculada difere 2.1% da declarada
+geojson,1065d640-7b0e-47f8-8b33-10418da97bce,2022,1.787,1.863,2,área calculada difere 4.2% da declarada; sobrepõe outro registro em 174 m²
+geojson,11b38c56-c7f3-45b3-9ccd-bc7f506f4c19,2016,2.645,2.606,2,contorno inválido: Self-intersection[-43.5914 -21.7114]; área calculada difere 1.5% da declarada
+geojson,16103290-3f00-45e9-a954-49115d2c278f,2006,2.298,2.361,2,contorno inválido: Self-intersection[-43.497 -21.6788]; área calculada difere 2.7% da declarada
+geojson,1ce18c0b-4395-4cce-9cf3-0b1b518a74a8,2006,5.188,5.258,2,contorno inválido: Self-intersection[-43.5765 -21.8937]; área calculada difere 1.4% da declarada
+geojson,2420d3e0-8f4b-4bae-b263-0e07341e373d,2006,2.675,2.639,2,contorno inválido: Self-intersection[-43.4839 -21.83]; área calculada difere 1.4% da declarada
+geojson,26683655-9c5f-4a02-999f-3e40365f97a3,2006,1.382,1.34,2,contorno inválido: Self-intersection[-43.6529 -21.7292]; área calculada difere 3.0% da declarada
+geojson,26781192-2b3e-4f62-97dd-8e5b6c574165,2006,4.704,4.523,2,contorno inválido: Self-intersection[-43.5161 -21.6136]; área calculada difere 3.9% da declarada
+geojson,26da12fe-acee-4962-a90e-6e2505913e61,2024,1.131,1.047,2,contorno inválido: Self-intersection[-43.5442 -21.907]; área calculada difere 7.4% da declarada
+geojson,2b44c58f-914c-4cc5-8d16-9029454132ec,2021,2.62,2.579,2,contorno inválido: Self-intersection[-43.5419 -21.6448]; área calculada difere 1.5% da declarada
+geojson,2c01875d-7b45-496c-aaac-c11485525fe7,2010,10.42,10.535,2,contorno inválido: Self-intersection[-43.5545 -21.8609]; área calculada difere 1.1% da declarada
+geojson,2d91e046-937d-4e90-9aaf-9b8912b924fd,2006,1.167,1.051,2,contorno inválido: Self-intersection[-43.6658 -21.7233]; área calculada difere 9.9% da declarada
+geojson,2fac4a34-49cb-41a5-a5ee-5a26737f3cc3,2006,1.971,2.024,2,contorno inválido: Self-intersection[-43.3903666666667 -21.8163166666667]; área calculada difere 2.7% da declarada
+geojson,3140b3f4-e36e-419f-a214-620280a7cc54,2006,1.448,1.505,2,contorno inválido: Self-intersection[-43.6256 -21.8356]; área calculada difere 4.0% da declarada
+geojson,32467ab4-ebf2-4184-a4e7-8f4dbcf9c28a,2006,2.139,2.164,2,contorno inválido: Self-intersection[-43.6268 -21.7707]; área calculada difere 1.2% da declarada
+geojson,34d669e7-fdd0-46c5-9b4d-aa6e916c2e4e,2008,3.654,3.563,2,contorno inválido: Self-intersection[-43.49245 -21.735]; área calculada difere 2.5% da declarada
+geojson,3717e7ab-4017-4954-8871-9910e9f5d5df,2004,2.577,2.537,2,contorno inválido: Self-intersection[-43.4525 -21.7719]; área calculada difere 1.6% da declarada
+geojson,372fd27e-3e48-4e37-bc88-077cda193000,2011,3.066,3.183,2,contorno inválido: Self-intersection[-43.5536 -21.7921]; área calculada difere 3.8% da declarada
+geojson,3cfd2e2f-d063-4c77-8175-62d4959cf073,2004,1.762,1.731,2,contorno inválido: Self-intersection[-43.3862 -21.65]; área calculada difere 1.8% da declarada
+geojson,3f185953-4e30-4acb-bb02-fbce005c83f6,2004,2.252,2.158,2,contorno inválido: Self-intersection[-43.4669 -21.8005]; área calculada difere 4.2% da declarada
+geojson,41d5e710-b252-4291-ad66-731d3ff27094,2006,1.617,1.707,2,contorno inválido: Self-intersection[-43.5185 -21.7561]; área calculada difere 5.5% da declarada
+geojson,4247171e-2a7f-4eed-bb61-cb8f8a9ff56d,2006,3.088,2.984,2,contorno inválido: Self-intersection[-43.6506 -21.7441]; área calculada difere 3.4% da declarada
+geojson,43e15e79-888c-4483-a62f-96ade61953e9,2004,2.358,2.331,2,contorno inválido: Self-intersection[-43.6094 -21.7386]; área calculada difere 1.1% da declarada
+geojson,48fcc8b5-aa7a-4ecc-b918-dec52c2d383a,2004,6.814,6.682,2,contorno inválido: Self-intersection[-43.4654 -21.8289]; área calculada difere 1.9% da declarada
+geojson,4dcbcaa0-9339-401f-8abb-44aed245c9c6,2004,3.546,3.288,2,contorno inválido: Self-intersection[-43.5504 -21.7003]; área calculada difere 7.3% da declarada
+geojson,4f0ad233-9fd0-41e8-ada5-89abae44e0dd,2008,1.987,2.074,2,contorno inválido: Ring Self-intersection[-43.5586 -21.6572]; área calculada difere 4.4% da declarada
+geojson,50b3b9ef-2e84-4947-af1a-2d328a119363,2006,3.514,3.582,2,contorno inválido: Self-intersection[-43.6441 -21.8569]; área calculada difere 1.9% da declarada
+geojson,54e55273-c0e9-4a7e-9597-ddbeca5cb9e4,2006,13.031,12.868,2,contorno inválido: Ring Self-intersection[-43.512 -21.6915]; área calculada difere 1.3% da declarada
+geojson,56881141-6f9c-41f1-b8d8-3801f49bb1b0,2004,1.505,1.479,2,contorno inválido: Self-intersection[-43.5804 -21.6173]; área calculada difere 1.7% da declarada
+geojson,5939de28-4995-447b-af06-d1a0516122eb,2014,1.38,1.433,2,área calculada difere 3.8% da declarada; sobrepõe outro registro em 174 m²
+geojson,5cb7c835-3413-4db6-9233-98c5d786d1e7,2004,10.891,11.029,2,contorno inválido: Self-intersection[-43.4034035714286 -21.8539071428571]; área calculada difere 1.3% da declarada
+geojson,6064200b-62c2-4e68-8914-1ba81a2f0fb9,2006,1.609,1.626,2,contorno inválido: Self-intersection[-43.5249 -21.7753]; área calculada difere 1.0% da declarada
+geojson,664b9175-e183-4097-a2ac-aed0242521fe,2006,2.443,2.474,2,contorno inválido: Self-intersection[-43.6548 -21.7231]; área calculada difere 1.3% da declarada
+geojson,68c2bc4d-02a5-44b6-8950-a3f4ca5e34d9,2004,4.067,4.134,2,contorno inválido: Self-intersection[-43.4383 -21.7761]; área calculada difere 1.7% da declarada
+geojson,6fd3b4b5-9b57-4635-b0f7-653bb5a8cb55,2004,2.754,2.805,2,contorno inválido: Self-intersection[-43.5125 -21.8151]; área calculada difere 1.9% da declarada
+geojson,72451547-8074-4666-859b-017ebd9a7cdc,2004,5.862,5.658,2,contorno inválido: Self-intersection[-43.5437 -21.9004]; área calculada difere 3.5% da declarada
+geojson,74940c07-150e-4208-bcc3-5904189e0b58,2004,7.043,6.953,2,contorno inválido: Self-intersection[-43.5111 -21.6183]; área calculada difere 1.3% da declarada
+geojson,77b16b26-b8ca-4fd2-832e-a1d5cc758ac4,2006,1.295,1.246,2,contorno inválido: Self-intersection[-43.3012666666667 -21.7857]; área calculada difere 3.8% da declarada
+geojson,77b5a197-eab1-4f12-a1de-9f57aa97b14f,2006,1.51,1.407,2,contorno inválido: Self-intersection[-43.5794 -21.89105]; área calculada difere 6.8% da declarada
+geojson,783340e5-11ee-483b-b123-bdbc352bd393,2010,4.031,3.945,2,contorno inválido: Self-intersection[-43.5573 -21.7769]; área calculada difere 2.1% da declarada
+geojson,7ae377e0-573c-4dfb-ac9d-f5fb5284079a,2006,1.013,1.049,2,contorno inválido: Self-intersection[-43.5223904761905 -21.7486047619048]; área calculada difere 3.6% da declarada
+geojson,7affa747-bbfe-405b-be13-4af68112ad08,2006,2.12,2.017,2,contorno inválido: Self-intersection[-43.5621 -21.6919]; área calculada difere 4.9% da declarada
+geojson,7f697822-55d3-4e37-9815-6b78f554474e,2014,1.256,1.207,2,contorno inválido: Self-intersection[-43.5888 -21.9147]; área calculada difere 3.9% da declarada
+geojson,8230ec9d-5f2a-4fac-812b-a7a1b8b8f844,2006,1.899,1.798,2,contorno inválido: Self-intersection[-43.5221 -21.7811]; área calculada difere 5.3% da declarada
+geojson,897aad12-382d-4a37-be8d-101970275691,2006,2.706,2.8,2,contorno inválido: Ring Self-intersection[-43.2204 -21.7791]; área calculada difere 3.5% da declarada
+geojson,8aea62b9-27c7-429e-90c3-2665e3b14e7e,2004,14.406,14.609,2,contorno inválido: Ring Self-intersection[-43.6148 -21.6357]; área calculada difere 1.4% da declarada
+geojson,8b4109dc-88a6-4f1b-84e2-486a9b36e2fb,2018,2.144,2.05,2,contorno inválido: Self-intersection[-43.3919 -21.7822]; área calculada difere 4.4% da declarada
+geojson,8b4b5ed0-e389-4ca0-9214-b277c9b5ca57,2008,5.157,5.093,2,contorno inválido: Self-intersection[-43.3429 -21.7018]; área calculada difere 1.2% da declarada
+geojson,8d33463d-4ba0-4c90-8e55-1bd580d000a4,2004,3.245,3.36,2,contorno inválido: Self-intersection[-43.6162913580247 -21.6424172839506]; área calculada difere 3.6% da declarada
+geojson,904d67ab-186a-4f33-b0a5-d8e5213c9c28,2006,1.272,1.203,2,contorno inválido: Self-intersection[-43.5821142857143 -21.8591]; área calculada difere 5.4% da declarada
+geojson,910ae2c1-f4eb-4479-876b-bf5ce84dcb04,2006,3.599,3.461,2,contorno inválido: Self-intersection[-43.5883 -21.6664]; área calculada difere 3.8% da declarada
+geojson,a19e2d5c-ce50-4d70-814a-a70529b0a72d,2004,2.726,2.676,2,contorno inválido: Self-intersection[-43.3864 -21.6507]; área calculada difere 1.8% da declarada
+geojson,a9625bc4-ab5e-4b5a-a31d-eb0d4a09842e,2006,10.173,10.299,2,contorno inválido: Self-intersection[-43.5845818181818 -21.7849636363636]; área calculada difere 1.2% da declarada
+geojson,ab1cdeb3-f45c-435f-b2b8-f74a5b7e5f5c,2018,1.292,1.335,2,contorno inválido: Ring Self-intersection[-43.5083 -21.6429]; área calculada difere 3.3% da declarada
+geojson,b558ad82-dd91-4365-bd0d-bea982adc1a6,2004,1.541,1.511,2,contorno inválido: Self-intersection[-43.578 -21.858205]; área calculada difere 1.9% da declarada
+geojson,b97de18d-fc79-42db-a983-a093cd0fdbc1,2023,1.229,1.286,2,contorno inválido: Self-intersection[-43.579475 -21.711725]; área calculada difere 4.6% da declarada
+geojson,b9aabf08-0c90-45e0-8701-a099335612e4,2004,8.312,8.165,2,contorno inválido: Self-intersection[-43.46 -21.6745]; área calculada difere 1.8% da declarada
+geojson,c59aba04-ef34-447a-8177-1d43f73db8c2,2006,2.883,2.76,2,contorno inválido: Self-intersection[-43.2247 -21.7846]; área calculada difere 4.3% da declarada
+geojson,c94989fa-d91e-42ac-9ab3-e4dc89db4212,2004,1.157,1.117,2,contorno inválido: Self-intersection[-43.6199 -21.6688]; área calculada difere 3.5% da declarada
+geojson,d1980c6a-b2fc-4af7-aba1-38eb69220bf4,2004,1.726,1.701,2,contorno inválido: Self-intersection[-43.6691 -21.7233]; área calculada difere 1.5% da declarada
+geojson,d8f19bda-ffea-4a79-9755-6a3bb461ebb0,2006,1.939,1.885,2,contorno inválido: Ring Self-intersection[-43.6534 -21.7196]; área calculada difere 2.8% da declarada
+geojson,d93448bc-6aad-485a-bc28-ccaf9b39ffd6,2004,1.086,1.054,2,contorno inválido: Self-intersection[-43.5302 -21.6891]; área calculada difere 3.0% da declarada
+geojson,da5c7a1d-3530-4ab9-bead-82698e90ea54,2004,1.626,1.552,2,contorno inválido: Self-intersection[-43.4781 -21.7878]; área calculada difere 4.6% da declarada
+geojson,db8ef158-de7d-41f2-a271-ff73e7fe7177,2006,1.579,1.505,2,contorno inválido: Self-intersection[-43.5147 -21.8512]; área calculada difere 4.7% da declarada
+geojson,de775da9-ba3f-4f87-ac77-d7658ff63edf,2004,4.016,3.949,2,contorno inválido: Self-intersection[-43.5396 -21.6134]; área calculada difere 1.7% da declarada
+geojson,e0a0fac6-f5f3-47b4-9814-a076df609d2e,2006,4.693,4.788,2,contorno inválido: Ring Self-intersection[-43.5816 -21.9086]; área calculada difere 2.0% da declarada
+geojson,e6326c98-decd-4292-8325-ba14e13524e2,2023,1.817,1.764,2,contorno inválido: Ring Self-intersection[-43.4343 -21.7772]; área calculada difere 2.9% da declarada
+geojson,e654cd18-0e46-461b-bbc2-2805928e06d5,2004,1.109,1.095,2,contorno inválido: Ring Self-intersection[-43.5065 -21.6417]; área calculada difere 1.3% da declarada
+geojson,ee6135ef-420b-4737-8be4-8fb89a593606,2024,1.634,1.723,2,contorno inválido: Self-intersection[-43.6499 -21.8478]; área calculada difere 5.4% da declarada
+geojson,eea3929d-f35a-4691-aa5c-702e937185d0,2006,1.524,1.49,2,contorno inválido: Self-intersection[-43.6063 -21.6596]; área calculada difere 2.2% da declarada
+geojson,effec971-b23d-49a8-beb6-3561f191b700,2006,1.195,1.099,2,contorno inválido: Self-intersection[-43.6013 -21.773]; área calculada difere 8.0% da declarada
+geojson,f7774a68-12d8-4840-95a3-8d3b1454fc02,2004,1.096,1.14,2,contorno inválido: Self-intersection[-43.5054 -21.6441]; área calculada difere 4.1% da declarada
+geojson,0027815a-bdc0-4944-b1ea-4ba50d235328,2006,13.753,13.78,1,contorno inválido: Self-intersection[-43.4165 -21.7985]
+geojson,0126bbef-0dbd-4a39-931a-620a2a14a3d9,2006,1.869,1.85,1,área calculada difere 1.0% da declarada
+geojson,0186547a-f05a-45c4-9896-c0f345cb7a04,2006,2.053,1.974,1,área calculada difere 3.8% da declarada
+geojson,023e812f-4037-48e3-89b7-02f1498c55aa,2004,4.351,4.266,1,área calculada difere 2.0% da declarada
+geojson,0281d480-7718-4b5b-93c5-50071364958e,2004,1.652,1.609,1,área calculada difere 2.6% da declarada
+geojson,02c67f8f-244e-4531-b8d8-774ccac93b5e,2008,2.753,2.842,1,área calculada difere 3.2% da declarada
+geojson,02f6cc1a-aed8-4b23-bd9d-dbf51a638be6,2006,1.59,1.621,1,área calculada difere 2.0% da declarada
+geojson,02f8cbc2-faf3-4f34-9e73-4f440d10f3dc,2021,1.733,1.851,1,área calculada difere 6.8% da declarada
+geojson,050e583f-9d98-4a83-823d-6a0b8cd4aca6,2013,3.666,3.967,1,área calculada difere 8.2% da declarada
+geojson,05135fd6-3033-44f5-8267-c9aee8c8448a,2006,1.448,1.399,1,área calculada difere 3.4% da declarada
+geojson,051c46b7-02a3-48d0-9dc3-b4234ca7ec1e,2006,2.227,2.167,1,área calculada difere 2.7% da declarada
+geojson,055f0506-429c-403a-a8b3-b7cbef8a7aad,2006,1.099,1.071,1,área calculada difere 2.5% da declarada
+geojson,0596c6ab-87f7-476f-80e1-ec26884f5537,2006,1.095,1.14,1,área calculada difere 4.1% da declarada
+geojson,0597f713-90dd-4c57-a9f0-85b4b4a1c43e,2022,1.083,0.961,1,área calculada difere 11.2% da declarada
+geojson,0603f13b-49ec-4e9f-a5bf-07509b5dbfa4,2006,2.879,2.877,1,contorno inválido: Self-intersection[-43.5805 -21.9392]
+geojson,0609168a-b9e8-487c-802e-c24435ff7aea,2006,3.937,3.822,1,área calculada difere 2.9% da declarada
+geojson,06d9c3d4-e621-46b1-936c-e86966867dce,2024,1.746,1.703,1,área calculada difere 2.5% da declarada
+geojson,070efe3d-d1f2-4016-a4f9-16b754e1b580,2006,1.017,1.059,1,área calculada difere 4.1% da declarada
+geojson,071717be-d87e-4c1d-b463-415bd76b9a20,2017,1.076,1.043,1,área calculada difere 3.0% da declarada
+geojson,0718ae3f-09be-42cf-9843-192aebe1dade,2004,2.048,1.982,1,área calculada difere 3.2% da declarada
+geojson,074838cb-e606-49a4-a6c0-1f28c96e6d18,2022,1.77,1.838,1,área calculada difere 3.9% da declarada
+geojson,07fed7dc-76de-4ed9-ac6b-fde29d277f2d,2004,8.491,8.464,1,contorno inválido: Self-intersection[-43.6716 -21.6609]
+geojson,084aecc7-5f5e-4e44-a137-35586883923a,2018,1.66,1.74,1,área calculada difere 4.9% da declarada
+geojson,099fb3fa-673c-4ff3-a4a3-13b09f897ecc,2018,3.591,3.641,1,área calculada difere 1.4% da declarada
+geojson,09d3eda1-c6ca-4e98-8757-14b1e6a4ef07,2008,2.093,2.035,1,área calculada difere 2.8% da declarada
+geojson,09f14f7b-23b6-4b39-a4a6-34606c95aed1,2006,1.289,1.328,1,área calculada difere 3.0% da declarada
+geojson,0a5fd04c-de6f-4d22-8542-415afe23f371,2006,1.245,1.185,1,área calculada difere 4.8% da declarada
+geojson,0a729229-555f-4671-bb22-f8184ba158b9,2006,1.622,1.62,1,contorno inválido: Self-intersection[-43.5891 -21.8363]
+geojson,0e700fca-61e1-4cfe-bbbf-d13c9461eb61,2004,3.77,3.709,1,área calculada difere 1.6% da declarada
+geojson,0e758891-0ee8-418f-b3d0-34ed833dc7c8,2006,2.496,2.296,1,área calculada difere 8.0% da declarada
+geojson,0e873403-c60b-43a5-aa97-4ef2868b6fc6,2006,1.485,1.559,1,área calculada difere 5.0% da declarada
+geojson,0ee26db6-01ff-46d8-b904-9e5ae870fbf9,2018,1.517,1.461,1,área calculada difere 3.7% da declarada
+geojson,0f495046-28f3-44cc-95c8-4c73fc1ccd54,2006,1.117,1.095,1,área calculada difere 2.0% da declarada
+geojson,0f4ac781-9ba0-4ff6-862b-7b0dd6fdaf12,2006,2.085,1.951,1,área calculada difere 6.4% da declarada
+geojson,0f6672b5-7496-46a9-97a7-1b99ed3c4a47,2006,1.461,1.489,1,área calculada difere 2.0% da declarada
+geojson,0f9864ca-9811-44fa-b162-501dc09f9c4c,2024,2.004,2.092,1,área calculada difere 4.4% da declarada
+geojson,0f99e8f1-11e1-4009-b0c8-625c7d783c86,2024,2.207,2.217,1,sobrepõe outro registro em 112 m²
+geojson,0fd3f28f-943b-4362-bfed-666cdfa6dd3d,2004,3.31,3.39,1,área calculada difere 2.4% da declarada
+geojson,10093073-5da0-4555-b07a-f7ea81462555,2008,1.706,1.751,1,área calculada difere 2.6% da declarada
+geojson,10715b99-9cf7-49fd-a4a2-d66b24574cba,2016,1.676,1.696,1,área calculada difere 1.2% da declarada
+geojson,1153c751-b63b-472a-b5fa-af6bb58d94c3,2004,2.658,2.755,1,área calculada difere 3.6% da declarada
+geojson,117a0b5c-037b-4324-8824-128188d80179,2004,3.882,3.802,1,área calculada difere 2.1% da declarada
+geojson,117ba142-a3dc-42d4-8800-aba1417ce847,2008,3.034,3.004,1,área calculada difere 1.0% da declarada
+geojson,1344e60e-9582-45ef-b2bf-34c9d7e0d8f3,2008,1.084,1.095,1,área calculada difere 1.0% da declarada
+geojson,137a99d3-c69d-480b-a390-1ef83c677c21,2006,1.071,0.997,1,área calculada difere 6.9% da declarada
+geojson,137c1b1f-bdee-4f52-aa05-e2ed09235354,2006,1.308,1.283,1,área calculada difere 1.9% da declarada
+geojson,13af5603-9bb7-4c83-9a83-e44b25b90c98,2006,6.923,7.027,1,área calculada difere 1.5% da declarada
+geojson,153ba13e-4943-4845-9b6f-9d1bbb0d38e7,2004,2.355,2.261,1,área calculada difere 4.0% da declarada
+geojson,1571abdc-a612-4bd4-a356-32f373a02b83,2008,11.208,11.257,1,contorno inválido: Self-intersection[-43.5573 -21.7765]
+geojson,15ab7214-c182-4560-a0d5-4603d0347d3a,2010,3.971,3.853,1,área calculada difere 3.0% da declarada
+geojson,16061484-606f-4058-b546-12e956100c53,2004,1.418,1.476,1,área calculada difere 4.1% da declarada
+geojson,186164d6-9d98-477d-ac19-3aedce0e0d09,2016,1.46,1.5,1,área calculada difere 2.8% da declarada
+geojson,18670cfc-0ec9-4587-b33e-1872e5975999,2006,1.109,1.076,1,área calculada difere 3.0% da declarada
+geojson,188e4ab3-69b6-4fae-b881-7cbf506d4825,2010,3.451,3.359,1,área calculada difere 2.7% da declarada
+geojson,18bac9c3-145b-4121-abfc-60be8cbaa7fe,2004,1.227,1.266,1,área calculada difere 3.2% da declarada
+geojson,18c6302f-8607-424b-8d8c-69f4502bb7f8,2004,1.483,1.42,1,área calculada difere 4.2% da declarada
+geojson,195aa775-7b69-4c24-9b0e-0652c47ef81e,2004,1.65,1.673,1,área calculada difere 1.4% da declarada
+geojson,19b77533-9ca6-4218-be15-79f823e72173,2016,1.619,1.565,1,área calculada difere 3.4% da declarada
+geojson,19c4c925-ca54-44bd-b918-5ce0d025c556,2008,6.466,6.35,1,área calculada difere 1.8% da declarada
+geojson,19e7181a-ee7b-4902-b99b-16e0a8dc2c41,2014,3.712,3.751,1,área calculada difere 1.0% da declarada
+geojson,1a21a89f-9d68-40a0-a444-5543a6b89c2c,2024,1.231,1.17,1,área calculada difere 5.0% da declarada
+geojson,1a69d5c8-9740-4505-bb0c-34a4376e187e,2024,1.497,1.582,1,área calculada difere 5.6% da declarada
+geojson,1aa44d46-822d-4ef6-b258-b25022cf5a57,2004,1.26,1.318,1,área calculada difere 4.6% da declarada
+geojson,1b082e8e-f492-4ffe-9549-3087d5e9fa5d,2004,1.042,1.025,1,área calculada difere 1.6% da declarada
+geojson,1b9454ba-8777-4198-9796-14e821baf63e,2014,1.427,1.467,1,área calculada difere 2.8% da declarada
+geojson,1bc54616-88d4-4e35-99ce-e2f805434997,2004,1.308,1.41,1,área calculada difere 7.7% da declarada
+geojson,1c80cc91-7317-4904-b027-342db7014ec5,2016,2.107,2.178,1,área calculada difere 3.4% da declarada
+geojson,1cb2e102-654c-4d12-a191-c283c107fec4,2024,1.35,1.416,1,área calculada difere 4.9% da declarada
+geojson,1cc23949-8a0b-4c20-bc6f-25e6e7b69183,2006,1.399,1.345,1,área calculada difere 3.8% da declarada
+geojson,1ce3806b-3776-4cc7-b030-a760de57c85a,2006,4.401,4.322,1,área calculada difere 1.8% da declarada
+geojson,1cf1b42f-30ce-4155-899e-f8f6acdf04cc,2004,4.167,4.112,1,área calculada difere 1.3% da declarada
+geojson,1da477a1-610d-49f8-9f73-ab9ba1fb05cd,2008,1.861,1.808,1,área calculada difere 2.8% da declarada
+geojson,1ded391f-e62c-4ecd-bc76-a478ea19cdf3,2010,2.479,2.51,1,área calculada difere 1.2% da declarada
+geojson,1f3c9641-a467-460b-91bb-14d82fc9c081,2010,5.181,5.219,1,contorno inválido: Self-intersection[-43.5515 -21.8715]
+geojson,20414da8-3cd1-4ece-acf9-7f40505ae306,2004,1.568,1.592,1,área calculada difere 1.5% da declarada
+geojson,20b2cb91-b765-4818-8e1b-204515743afe,2013,1.452,1.392,1,área calculada difere 4.2% da declarada
+geojson,212160b8-52ca-4ac6-ac55-48b01edc63c5,2024,1.943,1.806,1,área calculada difere 7.1% da declarada
+geojson,21ceeb24-fa81-47d0-8f5c-156e3835428d,2006,1.057,0.974,1,área calculada difere 7.9% da declarada
+geojson,22667ca6-74da-4bb6-bcc9-028c7941f823,2006,2.564,2.431,1,área calculada difere 5.2% da declarada
+geojson,2332f6eb-4b1b-49d5-aa62-fb469d3a1da0,2006,1.672,1.633,1,área calculada difere 2.4% da declarada
+geojson,23b265e3-046e-44b7-8205-ad34d457be26,2004,1.109,1.122,1,área calculada difere 1.2% da declarada
+geojson,2545fe77-7ef7-419c-b198-77f7a01554df,2006,2.398,2.353,1,área calculada difere 1.8% da declarada
+geojson,25c40335-7365-4dfe-933f-7607e9130443,2011,1.158,1.198,1,área calculada difere 3.4% da declarada
+geojson,270e31b9-b132-4aec-a0d1-277281f33557,2006,2.925,2.872,1,área calculada difere 1.8% da declarada
+geojson,2767d653-dec7-4591-a3d0-8936f5cd98ed,2006,5.621,5.648,1,contorno inválido: Self-intersection[-43.6698 -21.7205]
+geojson,27c70ba5-a708-43b2-8431-ebc2bf68de1c,2006,7.649,7.66,1,contorno inválido: Self-intersection[-43.5764 -21.9112]
+geojson,27d492d3-b4b0-440a-bbfb-cf9fece5479c,2006,9.094,8.923,1,área calculada difere 1.9% da declarada
+geojson,27d95120-7308-47c2-a9fd-50d3bc312bb7,2006,1.01,1.025,1,área calculada difere 1.4% da declarada
+geojson,28180af9-fdb3-4fdb-9b8c-50c6801dc4ee,2006,1.865,1.765,1,área calculada difere 5.3% da declarada
+geojson,2819ba0a-661b-45f0-a6a4-59b8f54732a7,2004,1.667,1.614,1,área calculada difere 3.2% da declarada
+geojson,28d6e86c-d0f2-4637-bede-fe677d9f4f0f,2010,2.354,2.264,1,área calculada difere 3.8% da declarada
+geojson,2923ddb1-fe02-4053-b94b-caf0277b5c86,2008,1.612,1.616,1,contorno inválido: Ring Self-intersection[-43.6598 -21.6421]
+geojson,29bd73f6-e2e0-4874-b782-7da539fae71c,2011,1.862,1.817,1,área calculada difere 2.4% da declarada
+geojson,2a019760-39ff-40e8-accc-ebf62f5a94ff,2013,2.007,2.038,1,área calculada difere 1.5% da declarada
+geojson,2a2126fd-4bfd-4872-85bd-c1b9c429c110,2006,4.453,4.453,1,contorno inválido: Self-intersection[-43.4694 -21.8304]
+geojson,2a9413b0-1ecc-404a-8eaa-fafac85d2d36,2004,18.579,18.575,1,contorno inválido: Self-intersection[-43.599 -21.6372]
+geojson,2ae2e1e3-e454-4634-b0c2-cb1ae5b72c99,2006,5.429,5.338,1,área calculada difere 1.7% da declarada
+geojson,2aef907b-02b3-4028-8cb1-4ad093b17800,2004,4.572,4.731,1,área calculada difere 3.5% da declarada
+geojson,2af7ca14-cd69-4e23-97dc-e3122c893d93,2006,2.715,2.66,1,área calculada difere 2.0% da declarada
+geojson,2b6041d6-cc59-48a2-981a-6ca0b123281b,2006,1.656,1.557,1,área calculada difere 6.0% da declarada
+geojson,2c24d857-f9ae-4966-a69f-bea2dae9b6db,2006,5.937,6.031,1,área calculada difere 1.6% da declarada
+geojson,2c5761dc-bc75-4925-af05-70e1172890b6,2006,1.235,1.318,1,área calculada difere 6.7% da declarada
+geojson,2d551b7b-a0f4-4345-96b4-6c3e33e9571d,2006,1.001,1.122,1,área calculada difere 12.1% da declarada
+geojson,2d615823-37e5-4f88-a378-83dca07d8311,2013,1.891,1.872,1,área calculada difere 1.0% da declarada
+geojson,2ee20330-5abf-4a8c-b0ca-87ab85a899d8,2006,4.607,4.935,1,área calculada difere 7.1% da declarada
+geojson,2ef66cd7-8ce5-4a7c-a43c-ddb9db0188ae,2021,2.678,2.72,1,área calculada difere 1.6% da declarada
+geojson,2efb9a24-3d95-41dd-862c-756b35025eb3,2006,12.25,12.448,1,área calculada difere 1.6% da declarada
+geojson,3028a203-998b-4194-bc3e-0e128cb48962,2014,2.564,2.637,1,área calculada difere 2.9% da declarada
+geojson,3035c7af-abe6-44fe-bcf3-e829c409ed1c,2018,3.258,3.231,1,contorno inválido: Self-intersection[-43.6322161290323 -21.617464516129]
+geojson,30795f02-044e-4cd7-831b-acfa02e7edf8,2020,1.488,1.544,1,área calculada difere 3.8% da declarada
+geojson,30ac3d74-0e95-4af3-8781-3010e3c077a6,2006,1.763,1.781,1,área calculada difere 1.0% da declarada
+geojson,30fc6912-15c0-4cbb-a7c1-3b507ac110d0,2008,2.005,2.025,1,área calculada difere 1.0% da declarada
+geojson,30fd6cb9-b35b-4131-8caf-f5c6f945782d,2004,2.486,2.516,1,área calculada difere 1.2% da declarada
+geojson,31553e5e-4789-45d0-b9dd-aabdd025611a,2006,5.298,5.124,1,área calculada difere 3.3% da declarada
+geojson,31c57f5d-e6d4-46a6-bf21-395c19f35547,2004,2.485,2.418,1,área calculada difere 2.7% da declarada
+geojson,322f0911-0198-4c5e-95ef-ed3a9a0b28ae,2021,1.784,1.667,1,área calculada difere 6.5% da declarada
+geojson,3256fb61-9150-4b47-9aa5-c57d8441b1d8,2010,1.409,1.546,1,área calculada difere 9.7% da declarada
+geojson,327615a6-1b6e-46f6-8224-16393f44bea3,2006,10.376,10.074,1,área calculada difere 2.9% da declarada
+geojson,33366496-2047-445b-bf64-72a759e2c18e,2004,10.598,10.683,1,contorno inválido: Ring Self-intersection[-43.6729 -21.6393]
+geojson,33d06dea-4486-44df-badb-78276373dfcb,2006,5.212,5.283,1,área calculada difere 1.4% da declarada
+geojson,3446816d-24d7-4847-82c3-1aa963ce35cb,2006,2.633,2.72,1,área calculada difere 3.3% da declarada
+geojson,3490ed64-e23e-4ecb-a103-a390b82725e2,2004,1.239,1.219,1,área calculada difere 1.6% da declarada
+geojson,357d6b7b-18c9-462c-9537-efd5b67411e1,2006,5.503,5.635,1,área calculada difere 2.4% da declarada
+geojson,358896de-e174-4f9c-bd24-66dadcb8dad3,2006,2.176,2.114,1,área calculada difere 2.9% da declarada
+geojson,35ea5b60-f6fe-4d1a-94f0-f0adcbb765c1,2018,4.588,4.639,1,área calculada difere 1.1% da declarada
+geojson,36170757-0174-4972-a302-90b93fc48bee,2004,3.333,3.416,1,área calculada difere 2.5% da declarada
+geojson,3638e80f-897a-4dba-9ecb-9f645a7fbe32,2006,2.098,2.138,1,área calculada difere 1.9% da declarada
+geojson,366741f6-837c-48c5-a6aa-bab450a39311,2006,2.132,2.165,1,área calculada difere 1.5% da declarada
+geojson,369c0a1a-c45e-4935-ae32-3e50c41e55e2,2006,4.663,4.61,1,área calculada difere 1.1% da declarada
+geojson,36bf1415-9690-4281-ae88-38b971f1092a,2004,2.77,2.724,1,área calculada difere 1.7% da declarada
+geojson,37a3b929-3627-4ac3-93ba-85a5c076f69a,2006,1.106,1.014,1,área calculada difere 8.4% da declarada
+geojson,37f02e31-c10d-410b-9a45-f2b516aa4303,2004,4.023,4.098,1,área calculada difere 1.9% da declarada
+geojson,387d9340-aa87-4322-ac44-70ff1d227281,2006,6.436,6.483,1,contorno inválido: Self-intersection[-43.5046 -21.8748]
+geojson,38a037f0-b65a-44bf-a90c-7f2b136c41c8,2004,1.208,1.186,1,área calculada difere 1.8% da declarada
+geojson,39788267-f722-436a-b63a-39d5d63a2799,2010,2.44,2.341,1,área calculada difere 4.1% da declarada
+geojson,3a43cfe7-1283-41fd-bb41-1fd54893b740,2006,1.028,1.082,1,área calculada difere 5.3% da declarada
+geojson,3a9b1643-b549-4fde-8c92-b8dec7969ea7,2006,1.253,1.22,1,área calculada difere 2.6% da declarada
+geojson,3aba16a2-5ace-463d-9e2f-2710b9cfe712,2004,8.458,8.726,1,área calculada difere 3.2% da declarada
+geojson,3ac32fc7-f04e-4edc-89eb-37d28661194c,2016,1.568,1.507,1,área calculada difere 3.9% da declarada
+geojson,3b6900bf-5b9d-4c23-b1bf-78121e2cc267,2006,3.273,3.239,1,área calculada difere 1.1% da declarada
+geojson,3c0da564-b119-4c61-802c-519c6478d0ae,2006,1.786,1.719,1,área calculada difere 3.8% da declarada
+geojson,3c1e09f5-a753-4f8c-bf6e-7d3c1befd0c6,2008,2.051,1.998,1,área calculada difere 2.6% da declarada
+geojson,3ca3f0d5-bcb3-4750-bc57-a1134bf1fcb1,2006,1.262,1.13,1,área calculada difere 10.5% da declarada
+geojson,3ce145f0-35d3-4862-b52a-a0533287bd9b,2008,1.235,1.215,1,área calculada difere 1.6% da declarada
+geojson,3daa5530-a2af-4b4e-8cc4-fafa873d4085,2006,3.742,3.906,1,área calculada difere 4.4% da declarada
+geojson,3ee2ce42-1b36-4822-8ac5-490af054f9f4,2006,2.099,2.073,1,área calculada difere 1.2% da declarada
+geojson,3f94fd29-eaaf-4257-92b8-7c3fcc3141d1,2008,1.916,1.869,1,área calculada difere 2.5% da declarada
+geojson,3faf7613-4627-4d82-a773-8bc0d38c6731,2017,1.764,1.858,1,área calculada difere 5.3% da declarada
+geojson,4013e4e1-5de3-4778-8b1b-56badb60eb6b,2006,1.88,1.901,1,área calculada difere 1.1% da declarada
+geojson,4029fadf-d538-4e62-9a65-4ded2395cf36,2006,6.539,6.198,1,área calculada difere 5.2% da declarada
+geojson,404f74db-7976-4787-8c2b-0f5116add23a,2006,2.369,2.419,1,área calculada difere 2.1% da declarada
+geojson,40998250-3db8-4b51-aeee-55311c5ca98b,2006,1.567,1.586,1,área calculada difere 1.2% da declarada
+geojson,40f0571d-98e1-4098-ab6c-0998c9944da2,2008,1.436,1.455,1,área calculada difere 1.4% da declarada
+geojson,419258eb-2d06-4f38-bf85-8039c3a14ac4,2006,1.101,1.049,1,área calculada difere 4.7% da declarada
+geojson,4236b5ac-274c-405c-bf18-b80445d92003,2006,2.778,2.831,1,área calculada difere 1.9% da declarada
+geojson,42588633-4d00-4964-a5c9-61a86030d431,2018,1.511,1.496,1,contorno inválido: Self-intersection[-43.521175 -21.869875]
+geojson,429e55b5-cfbe-42ca-b096-3ad83d51172a,2006,2.957,3.009,1,área calculada difere 1.7% da declarada
+geojson,42bdda6c-ccf2-4386-8245-269e8552e342,2004,1.865,1.851,1,contorno inválido: Self-intersection[-43.4577 -21.6697]
+geojson,43065b17-d055-4f59-ae58-8f5cc9b90205,2006,1.221,1.175,1,área calculada difere 3.8% da declarada
+geojson,43d34d26-dab1-4741-a32e-0f84c7c1b773,2006,3.155,3.101,1,área calculada difere 1.7% da declarada
+geojson,44606b8d-5076-4a2f-aa10-ee6c09cf79de,2004,1.342,1.305,1,área calculada difere 2.8% da declarada
+geojson,446fa393-720f-4b16-bb62-5a9740dea792,2025,2.163,2.121,1,área calculada difere 2.0% da declarada
+geojson,44bdbcb3-9cbd-4c7a-b001-dbc5d075e420,2006,1.023,0.899,1,área calculada difere 12.1% da declarada
+geojson,44dbd930-18c5-465c-8cfd-b3be67361c7d,2004,1.067,1.047,1,área calculada difere 1.9% da declarada
+geojson,45923cab-7f0c-49a8-8c6f-07327f874cf0,2006,3.581,3.662,1,área calculada difere 2.3% da declarada
+geojson,459522a0-9355-4715-8693-c13f548582ac,2006,10.465,10.3,1,área calculada difere 1.6% da declarada
+geojson,459c4669-cf4d-4376-bc78-603a83cdfc6d,2017,2.105,2.138,1,área calculada difere 1.6% da declarada
+geojson,45e0a4b6-d655-4802-ab0c-0a06fe7ed61e,2006,13.103,13.556,1,área calculada difere 3.5% da declarada
+geojson,45ec6227-ff2c-4ddd-a116-86b98ba753f5,2006,1.707,1.73,1,área calculada difere 1.3% da declarada
+geojson,46c2c094-27d8-4074-b999-8337c3648ad9,2014,1.23,1.174,1,área calculada difere 4.5% da declarada
+geojson,47615d8d-b249-4703-b86f-6233c2e7db4a,2006,1.968,2.013,1,área calculada difere 2.3% da declarada
+geojson,4893a5a0-fc69-4efb-9574-2fbbe62d7562,2004,1.487,1.506,1,área calculada difere 1.2% da declarada
+geojson,48dcc7cc-1e03-4cfb-bb90-8c0d270d43e5,2010,1.818,1.863,1,área calculada difere 2.5% da declarada
+geojson,48dfbf87-27ce-4138-9e25-c5a877d7f4b7,2006,2.633,2.718,1,área calculada difere 3.2% da declarada
+geojson,491f1449-551a-4ca0-88cc-c9631699e155,2004,3.364,3.24,1,área calculada difere 3.7% da declarada
+geojson,49cbf81a-2ab1-4bbc-8ad3-24b007167189,2013,3.313,3.419,1,área calculada difere 3.2% da declarada
+geojson,4a29d9dd-7f9f-42a3-a6fa-a3ad8f3c918b,2006,2.06,2.159,1,área calculada difere 4.8% da declarada
+geojson,4a32ec19-60e7-42eb-ab30-9de70be5c9e2,2020,1.526,1.493,1,área calculada difere 2.1% da declarada
+geojson,4a340704-b62a-4912-a290-5c668b428eb3,2008,4.471,4.542,1,área calculada difere 1.6% da declarada
+geojson,4a949f7f-6a04-49b3-ba78-9f52f188694d,2018,2.346,2.29,1,área calculada difere 2.4% da declarada
+geojson,4aab7eb7-73b1-4a93-a38a-20da83c870e2,2013,1.41,1.495,1,área calculada difere 6.0% da declarada
+geojson,4b05b794-830d-4307-ac69-6a7d8ac72125,2006,1.76,1.741,1,área calculada difere 1.1% da declarada
+geojson,4b2cdd84-e58b-4e3b-b6e2-1167b6807a87,2006,4.475,4.686,1,área calculada difere 4.7% da declarada
+geojson,4b7a7aef-9956-4b34-9396-fcaafd57df88,2006,1.254,1.288,1,área calculada difere 2.7% da declarada
+geojson,4bf343aa-2d2e-408a-9107-a6e63db26a49,2006,2.216,2.148,1,área calculada difere 3.1% da declarada
+geojson,4c12719e-c61a-423a-8336-3235d8b462a7,2020,1.982,2.022,1,área calculada difere 2.0% da declarada
+geojson,4d0c78e7-9435-4268-9eff-752608b97199,2004,1.139,1.158,1,área calculada difere 1.6% da declarada
+geojson,4db35b1e-4ece-44fe-8029-fcaf38db981f,2021,1.53,1.477,1,área calculada difere 3.5% da declarada
+geojson,4db50068-175a-48f3-be58-ae3fc08a6ce6,2006,1.804,1.78,1,área calculada difere 1.3% da declarada
+geojson,4dc2647a-7571-4dfc-892d-0ee242422380,2016,5.02,5.012,1,contorno inválido: Ring Self-intersection[-43.5844 -21.7094]
+geojson,4dee8f12-2d2c-40ce-a4ed-5f5b0a5805e2,2006,1.369,1.346,1,área calculada difere 1.7% da declarada
+geojson,4defdb97-364e-41d4-8c6a-ba9b53c9929f,2004,2.286,2.315,1,área calculada difere 1.3% da declarada
+geojson,4e5a503f-2df9-4107-b264-3986744dc82c,2004,2.652,2.6,1,área calculada difere 2.0% da declarada
+geojson,4ea34c0a-4686-4b42-8b9f-54eead30aa5f,2006,2.195,2.17,1,área calculada difere 1.2% da declarada
+geojson,4ee079c0-272d-4405-90ae-9650c60e4f9f,2006,3.348,3.305,1,área calculada difere 1.3% da declarada
+geojson,4efcf9eb-8824-4ae8-9f0b-061ee6e2be25,2006,1.084,1.106,1,área calculada difere 2.0% da declarada
+geojson,4f6a5f75-c10d-4ccb-ae74-a9d20e6c28f3,2004,10.447,10.583,1,área calculada difere 1.3% da declarada
+geojson,4f9ab392-56ec-4aa0-a241-08007e731c97,2006,1.26,1.281,1,área calculada difere 1.7% da declarada
+geojson,51255932-344e-4171-86ec-23a11a488d3a,2018,2.951,2.892,1,área calculada difere 2.0% da declarada
+geojson,51a63924-b908-4084-be9e-f5abd743cf31,2006,1.281,1.333,1,área calculada difere 4.1% da declarada
+geojson,51d218f7-6b3a-4162-9c77-48670b046269,2006,2.717,2.799,1,área calculada difere 3.0% da declarada
+geojson,51e1a83b-7c4c-41c1-bbc4-2ffd56c73910,2018,2.309,2.255,1,área calculada difere 2.3% da declarada
+geojson,523b44b8-fdee-4bd4-adc3-119e03caa9ff,2006,2.731,2.782,1,área calculada difere 1.9% da declarada
+geojson,529cddf2-2ce5-404f-9f31-4bf88e115465,2008,1.25,1.181,1,área calculada difere 5.5% da declarada
+geojson,52a83eef-f1e3-4506-a18b-293456ede253,2006,1.505,1.471,1,área calculada difere 2.3% da declarada
+geojson,52c64cf2-ebe6-4b6e-9ff7-8d5c6e933a07,2006,1.45,1.506,1,área calculada difere 3.8% da declarada
+geojson,52fb678f-3101-40a1-9a6c-3d7b9eb3a9b7,2006,1.311,1.255,1,área calculada difere 4.3% da declarada
+geojson,533566f8-ed45-47af-a0fa-1b3d015d80e0,2006,1.812,1.863,1,área calculada difere 2.8% da declarada
+geojson,5619ed89-d162-48e8-971a-5812b5d80670,2006,3.106,3.229,1,área calculada difere 4.0% da declarada
+geojson,56f72acb-d932-42d8-957c-b9ca86b3d159,2006,7.63,7.496,1,área calculada difere 1.8% da declarada
+geojson,5858b97f-f6e5-4641-8adf-58e40f16e97f,2004,1.208,1.282,1,área calculada difere 6.1% da declarada
+geojson,58f2f7ad-b52b-44a1-a51d-0147b046fc0e,2004,1.601,1.453,1,área calculada difere 9.2% da declarada
+geojson,58f8118e-1f78-4522-af47-35501aefa39b,2004,4.647,4.591,1,área calculada difere 1.2% da declarada
+geojson,59356672-a8dc-43d8-951f-f629d1308f41,2010,2.815,2.721,1,área calculada difere 3.3% da declarada
+geojson,59498daf-289c-4831-81e3-d4da1d38f0d0,2018,1.093,1.106,1,área calculada difere 1.2% da declarada
+geojson,597f08b9-b414-4f58-af87-3a573789feb5,2006,4.316,4.414,1,área calculada difere 2.3% da declarada
+geojson,5a56ec41-5ad3-4613-ad87-0fc600cd5885,2006,1.839,1.741,1,área calculada difere 5.3% da declarada
+geojson,5b1e1784-e40b-4b25-8099-f6937d5fc3e9,2006,3.489,3.565,1,área calculada difere 2.2% da declarada
+geojson,5b56ad36-d1f0-4316-ac06-d6180de69dc6,2004,1.485,1.593,1,área calculada difere 7.3% da declarada
+geojson,5ca84176-3c67-4234-979a-f5fe521e45ce,2004,3.0,3.117,1,área calculada difere 3.9% da declarada
+geojson,5cef2d59-417f-490a-bf2a-49655e385edd,2006,2.077,2.003,1,área calculada difere 3.6% da declarada
+geojson,5d2dee93-cafd-440e-a0d4-220351ead63a,2006,3.967,4.029,1,área calculada difere 1.5% da declarada
+geojson,5d72cdd7-05f9-40ef-9eab-22767939c080,2004,4.266,4.368,1,área calculada difere 2.4% da declarada
+geojson,5d7d0f2a-8daf-4ccd-943e-02781612d9e8,2006,3.524,3.626,1,área calculada difere 2.9% da declarada
+geojson,5e477e05-a7bb-433c-8412-7449f92a0522,2010,1.179,1.135,1,área calculada difere 3.8% da declarada
+geojson,5e9e8e77-2a96-4755-aaf8-e185ad54d7da,2021,1.773,1.736,1,área calculada difere 2.1% da declarada
+geojson,5eea9c56-b475-4f0a-a7ee-491846e8c518,2004,2.343,2.447,1,área calculada difere 4.4% da declarada
+geojson,5ef0e3ee-b765-4fce-bc57-e5bfd886b299,2004,3.03,3.0,1,área calculada difere 1.0% da declarada
+geojson,5f375bdc-4f1d-484a-a0dd-8752e3390b3d,2024,2.5,2.547,1,área calculada difere 1.9% da declarada
+geojson,5f73052d-0b5c-478d-b32f-41de06cac0df,2006,8.17,8.303,1,área calculada difere 1.6% da declarada
+geojson,5fd0d4c2-40c4-4ea8-8222-affb5731b8df,2010,1.631,1.552,1,área calculada difere 4.8% da declarada
+geojson,6012168d-2b74-45f1-87c9-ec719f301fd1,2004,1.932,2.04,1,área calculada difere 5.6% da declarada
+geojson,601ae834-51ed-4536-8a39-502f72e66bcc,2004,1.623,1.675,1,área calculada difere 3.2% da declarada
+geojson,60dded55-ec5d-410f-942e-0380b2783cb0,2006,4.111,3.948,1,área calculada difere 4.0% da declarada
+geojson,61455ad9-bdcd-49a5-b452-e8c46c20e2b2,2024,2.462,2.502,1,área calculada difere 1.6% da declarada
+geojson,619e897c-1e7b-43b5-9876-c25d3e5c18d0,2004,1.057,1.083,1,área calculada difere 2.4% da declarada
+geojson,62ee2b35-e06e-4bb1-abfe-1c4db687b3f2,2018,1.341,1.254,1,área calculada difere 6.5% da declarada
+geojson,6375ab16-ff74-43a8-afbb-10a1e113802c,2011,6.112,6.074,1,contorno inválido: Self-intersection[-43.6347 -21.6605]
+geojson,64335a3c-3c43-4708-9a6b-ea06497065a9,2006,3.832,3.768,1,área calculada difere 1.7% da declarada
+geojson,6437e46a-7584-4e1c-b180-45d62fcd13b1,2004,1.702,1.792,1,área calculada difere 5.2% da declarada
+geojson,644f6139-4b61-4e11-a09e-bbd534b67461,2006,1.333,1.381,1,área calculada difere 3.6% da declarada
+geojson,6484cad0-b507-491a-b6ae-79fe5f94cc4c,2006,2.165,2.092,1,área calculada difere 3.4% da declarada
+geojson,65d6c678-32ea-4205-837e-49ae5e05862a,2004,1.829,1.881,1,área calculada difere 2.8% da declarada
+geojson,6612ee8e-cb93-4ec4-a078-a41cae7d0b80,2006,1.916,1.967,1,área calculada difere 2.7% da declarada
+geojson,663bd443-b6b0-4553-9201-ca1efa1d4496,2011,1.201,1.249,1,área calculada difere 4.0% da declarada
+geojson,66846fd9-a835-4053-86cc-308c2a81bbbe,2014,1.848,1.764,1,área calculada difere 4.6% da declarada
+geojson,66e3ef58-4736-40e0-9a99-d9495846b73c,2010,2.171,2.091,1,área calculada difere 3.7% da declarada
+geojson,68f167ff-ca7b-4aff-857a-154394c87686,2006,3.141,3.262,1,área calculada difere 3.8% da declarada
+geojson,68ff8496-ebe6-4a13-91d2-6fbdc029a5a9,2004,3.059,2.935,1,área calculada difere 4.1% da declarada
+geojson,6900415c-2ddf-4fc8-a2ce-4916f340bd34,2006,1.614,1.581,1,área calculada difere 2.0% da declarada
+geojson,6a4e371b-d85c-4978-8f90-6b3e200c615b,2006,4.029,3.963,1,área calculada difere 1.6% da declarada
+geojson,6a58c2f6-0a0b-4922-ae13-b1aad6945367,2004,89.046,88.985,1,contorno inválido: Self-intersection[-43.2382 -21.78665]
+geojson,6aa14ff6-0dd2-4439-8b99-a7c2ca3198e9,2004,3.93,4.0,1,área calculada difere 1.8% da declarada
+geojson,6bbc838d-cb06-4fb3-b98c-11cd9c2310fa,2004,2.491,2.521,1,área calculada difere 1.2% da declarada
+geojson,6c1cd550-f63b-453a-b944-9157f6f66f3d,2016,1.6,1.662,1,área calculada difere 3.9% da declarada
+geojson,6c46a50c-2ebd-436d-a4ac-868696e4be1c,2010,2.557,2.623,1,área calculada difere 2.6% da declarada
+geojson,6ceda840-ca69-40e8-91d4-1b6c0f2a15cb,2006,1.96,1.855,1,área calculada difere 5.3% da declarada
+geojson,6d15c2f2-bc78-496c-9ba1-07542a815d88,2006,13.549,13.697,1,área calculada difere 1.1% da declarada
+geojson,6d8b14b0-0d33-477c-abbc-4539371baeca,2004,1.948,2.015,1,área calculada difere 3.5% da declarada
+geojson,6e2816e8-2388-40c9-a983-dd8c1a760cf0,2008,1.106,1.044,1,área calculada difere 5.6% da declarada
+geojson,6f030051-0ec5-4b9c-9a3a-5aa69cd508c3,2010,4.506,4.44,1,área calculada difere 1.5% da declarada
+geojson,6fafe0c8-86b4-42be-9da7-a3e0887f4b3e,2011,1.034,0.991,1,área calculada difere 4.2% da declarada
+geojson,703d4f4e-1775-4ca6-ad6b-05fb089b71fb,2006,1.23,1.391,1,área calculada difere 13.1% da declarada
+geojson,70623907-7301-4bbd-a8df-42ad39e8a6dd,2006,2.212,2.148,1,área calculada difere 2.9% da declarada
+geojson,7084a1a3-f19e-4379-8bb3-219f97804e39,2004,1.681,1.603,1,área calculada difere 4.6% da declarada
+geojson,70f07cdb-5735-4092-a764-9786c073053b,2008,1.994,1.97,1,área calculada difere 1.2% da declarada
+geojson,713a5b82-44b4-49ce-87e6-ff6687bd43c5,2006,4.297,4.313,1,contorno inválido: Self-intersection[-43.6531 -21.7357]
+geojson,716147b1-7634-4402-b7c6-f06865c43975,2011,1.609,1.628,1,área calculada difere 1.1% da declarada
+geojson,71e14ad2-85d1-4e02-9999-1f36f9c14772,2006,2.724,2.876,1,área calculada difere 5.6% da declarada
+geojson,71fbc381-ec12-489d-bf31-abd34175e407,2006,3.28,3.44,1,área calculada difere 4.9% da declarada
+geojson,723df869-f7cc-41a8-a568-373a73af445d,2008,14.028,14.222,1,área calculada difere 1.4% da declarada
+geojson,723eae42-18d7-4c37-9fe6-944b27d2ee57,2006,1.9,1.879,1,área calculada difere 1.1% da declarada
+geojson,728db40d-ad9f-4ee0-a545-e01f15024db1,2004,3.338,3.396,1,área calculada difere 1.7% da declarada
+geojson,72a5f325-a2d0-42b9-beb0-bef31f10b4c2,2006,12.209,12.013,1,área calculada difere 1.6% da declarada
+geojson,72b33690-72ab-4231-939d-01c4eaf0bbbb,2006,1.522,1.397,1,área calculada difere 8.2% da declarada
+geojson,7342bee4-3d3b-4977-9258-b5f9f7978b0f,2006,2.151,2.055,1,área calculada difere 4.4% da declarada
+geojson,7443ce20-fa3d-46ca-a05a-61d2a1a148fe,2004,1.742,1.896,1,área calculada difere 8.8% da declarada
+geojson,751c8656-7b5f-431a-8456-f8d8a450df71,2004,1.955,1.814,1,área calculada difere 7.2% da declarada
+geojson,7581c53a-fca7-45db-a914-965854582927,2004,3.082,3.02,1,área calculada difere 2.0% da declarada
+geojson,76404134-63f6-4be9-a796-74348944c69b,2004,5.199,5.066,1,área calculada difere 2.6% da declarada
+geojson,76fde9d8-7afd-4518-9f94-2d3387b149cc,2006,3.374,3.616,1,área calculada difere 7.2% da declarada
+geojson,7724eb48-1465-423d-aa37-dd1fba28902f,2021,3.374,3.413,1,área calculada difere 1.2% da declarada
+geojson,7773067e-10c8-482b-a79e-489d502a10d4,2017,2.101,2.044,1,área calculada difere 2.7% da declarada
+geojson,77fe97dd-43dc-4974-8cad-fa2c7d4a9aa2,2016,1.028,0.917,1,área calculada difere 10.8% da declarada
+geojson,78623dde-0cc1-474f-9fb8-a51978829407,2004,1.753,1.794,1,área calculada difere 2.4% da declarada
+geojson,78cca2be-37d9-46ac-8894-474989965561,2016,7.86,7.99,1,área calculada difere 1.7% da declarada
+geojson,793c1087-2fa8-45ea-9492-39391a655d4c,2008,2.105,2.042,1,área calculada difere 3.0% da declarada
+geojson,79d4b0ce-12ed-4bd4-b6fd-26ab9be6b743,2016,4.336,4.344,1,contorno inválido: Ring Self-intersection[-43.6568 -21.8436]
+geojson,7a1bd399-a7f3-4fa1-aea7-a87e983764f1,2006,2.192,2.061,1,área calculada difere 6.0% da declarada
+geojson,7b071f49-fb4c-4521-a8f1-9915d6e2f74d,2006,1.073,1.087,1,área calculada difere 1.4% da declarada
+geojson,7b0e8438-756d-4794-81cc-7be7f3ea69f8,2006,1.768,1.734,1,área calculada difere 1.9% da declarada
+geojson,7b5d7707-6114-40ce-9d7e-5ccc2c488140,2013,2.138,2.251,1,área calculada difere 5.3% da declarada
+geojson,7b923614-0b54-4904-95c1-114395dd988f,2006,2.957,2.904,1,área calculada difere 1.8% da declarada
+geojson,7c095fd6-c0f6-450c-a032-71183e284e8a,2004,1.133,1.164,1,área calculada difere 2.7% da declarada
+geojson,7cda383c-8873-48a5-ab61-6ceb5e245913,2008,3.065,3.03,1,área calculada difere 1.1% da declarada
+geojson,7d445635-8e1a-4372-8a4a-1c9682cbe82c,2004,2.93,2.993,1,área calculada difere 2.1% da declarada
+geojson,7dcb3d16-782a-48a9-800e-7261ca529669,2008,1.119,1.042,1,área calculada difere 6.8% da declarada
+geojson,7de4000c-6579-4379-b2ab-4a00f82070db,2004,3.831,3.822,1,contorno inválido: Self-intersection[-43.5242 -21.8868]
+geojson,7e414eba-a37c-4682-b0a6-ee21fc6964a2,2006,1.541,1.516,1,área calculada difere 1.6% da declarada
+geojson,7ee1f234-ccd2-48f4-84d1-3271ccf3041d,2006,1.276,1.225,1,área calculada difere 4.0% da declarada
+geojson,7ee8290a-c7fa-4d11-a2cd-df2341e896db,2006,2.141,2.332,1,área calculada difere 9.0% da declarada
+geojson,7f7c2ed9-12eb-4ddb-b3cb-be263c0df8fa,2004,3.135,3.216,1,área calculada difere 2.6% da declarada
+geojson,7f807298-19bb-485a-80ae-cd6d9d09bd21,2006,2.254,2.286,1,área calculada difere 1.4% da declarada
+geojson,7f943dad-56ed-4473-bc71-de062a578023,2004,6.438,6.363,1,área calculada difere 1.2% da declarada
+geojson,804f744f-d164-4701-b141-8ceeb50af644,2006,2.827,2.882,1,área calculada difere 1.9% da declarada
+geojson,8165eda4-1627-44e8-9758-436915b4e614,2018,2.341,2.371,1,área calculada difere 1.3% da declarada
+geojson,8281babb-1912-4e10-8c03-88bda9e2cd49,2004,3.879,3.962,1,área calculada difere 2.1% da declarada
+geojson,829c6a41-4868-4fa6-86ff-804e7a1e0024,2019,1.224,1.301,1,área calculada difere 6.3% da declarada
+geojson,833c2f1f-db4f-4f64-bbe5-d482c91fbbf4,2006,1.635,1.666,1,área calculada difere 1.9% da declarada
+geojson,84126088-f94a-4d62-beba-455254abf129,2004,2.508,2.608,1,área calculada difere 4.0% da declarada
+geojson,842fb339-3ffe-4c57-aa6f-dd34c36a61a3,2004,1.434,1.415,1,área calculada difere 1.3% da declarada
+geojson,84412816-c270-459a-b7bb-4a3fbc2471c3,2004,2.469,2.443,1,área calculada difere 1.0% da declarada
+geojson,848b3659-9e7b-4e75-a4d7-4ea9e4b9bead,2004,1.299,1.265,1,área calculada difere 2.6% da declarada
+geojson,848fd41e-d940-4e5b-a86c-a119c013974d,2006,2.907,2.854,1,área calculada difere 1.8% da declarada
+geojson,84ef26d1-b015-49db-8044-8682f77ee9c9,2018,1.393,1.415,1,área calculada difere 1.6% da declarada
+geojson,851a0359-775b-4f8f-b73e-a556817b8715,2004,2.09,2.135,1,área calculada difere 2.2% da declarada
+geojson,8527254d-9f23-4ea7-843e-22753ab66b07,2006,3.567,3.506,1,área calculada difere 1.7% da declarada
+geojson,85437c79-b454-4d88-a31c-fb21202864c8,2021,3.958,4.045,1,área calculada difere 2.2% da declarada
+geojson,862a8e0a-8875-485e-8b14-87253326880a,2004,1.278,1.335,1,área calculada difere 4.5% da declarada
+geojson,8851850b-6ad1-4dbb-bdb5-5b643b613846,2006,1.271,1.431,1,área calculada difere 12.6% da declarada
+geojson,88e005e9-0cf3-410c-8116-5e413e8e5589,2006,1.773,1.746,1,área calculada difere 1.5% da declarada
+geojson,88ea086c-787f-4b6a-837b-3d8b0682f55d,2010,5.237,5.261,1,contorno inválido: Self-intersection[-43.5389 -21.6398]
+geojson,89115703-673d-4e58-9482-bdfafafba251,2006,1.038,1.026,1,área calculada difere 1.1% da declarada
+geojson,89236d31-7c74-4d89-ae2b-85b8ca0df579,2004,1.938,1.902,1,área calculada difere 1.9% da declarada
+geojson,8950ea1d-42eb-415e-831a-af69e04a8216,2024,1.779,1.69,1,área calculada difere 5.0% da declarada
+geojson,89c1179a-f1ab-44d5-b6ed-539a94feb0ab,2006,1.879,1.935,1,área calculada difere 3.0% da declarada
+geojson,89d0d9ef-c669-42a9-a29b-1ba8a09c0709,2006,3.466,3.547,1,área calculada difere 2.3% da declarada
+geojson,89fc02b7-6b1e-4de4-ad37-274391cfeb05,2010,1.353,1.293,1,área calculada difere 4.5% da declarada
+geojson,8a121869-a3d7-4d58-a637-1e7af9ca8059,2004,2.193,2.273,1,área calculada difere 3.6% da declarada
+geojson,8a6ddffd-8852-4574-a1c4-4e6679662a0f,2004,1.604,1.699,1,área calculada difere 5.9% da declarada
+geojson,8b9b084a-1372-449f-89e9-c85d78f0f004,2018,2.037,2.087,1,área calculada difere 2.5% da declarada
+geojson,8bde6d1e-538b-460b-abc9-d8bf543d3762,2010,4.386,4.436,1,área calculada difere 1.1% da declarada
+geojson,8c1a2a9d-f03e-474b-9250-b5cca917baac,2006,1.854,1.933,1,área calculada difere 4.3% da declarada
+geojson,8c9d428c-e823-4684-b804-6070ce874423,2006,2.836,2.952,1,área calculada difere 4.1% da declarada
+geojson,8cd2dfcc-79ae-475b-ab51-7d7b704b2c93,2006,1.555,1.522,1,área calculada difere 2.1% da declarada
+geojson,8d121a17-5aa4-4e35-afdb-0165be1fb7de,2010,13.114,12.83,1,área calculada difere 2.2% da declarada
+geojson,8d2b23c3-b318-4f72-bab9-80c075253325,2006,2.417,2.387,1,área calculada difere 1.2% da declarada
+geojson,8d831a80-e887-4b9e-9fbd-852037b86e37,2006,3.485,3.583,1,área calculada difere 2.8% da declarada
+geojson,8d9d73b3-b481-4118-9530-a77e7a44a669,2006,9.709,9.817,1,área calculada difere 1.1% da declarada
+geojson,8de309e2-c490-45f2-bc27-a98b63d44eae,2006,1.226,1.271,1,área calculada difere 3.7% da declarada
+geojson,9039c45a-1355-4e40-8cb3-c3729274b275,2004,1.191,1.254,1,área calculada difere 5.3% da declarada
+geojson,9078fed2-c23a-4087-bd1f-d44869d8983c,2006,3.62,3.555,1,área calculada difere 1.8% da declarada
+geojson,90dc9846-19fc-47cd-aba0-e000a07fe9af,2025,1.215,1.168,1,área calculada difere 3.9% da declarada
+geojson,910b83c5-9080-4bd9-906a-c20ff9755b2f,2006,3.533,3.598,1,área calculada difere 1.9% da declarada
+geojson,9197d34f-a5b9-4797-adba-e7ec8c187822,2004,3.494,3.586,1,área calculada difere 2.6% da declarada
+geojson,91a85c20-aab0-4d25-9717-6f2edbaa4eaa,2004,2.579,2.684,1,área calculada difere 4.1% da declarada
+geojson,9233cfee-d6d1-4543-a1f7-3a19855c08de,2010,1.484,1.443,1,área calculada difere 2.8% da declarada
+geojson,92f3448f-06ec-49ef-a001-f07d5ba3d114,2008,1.206,1.249,1,área calculada difere 3.6% da declarada
+geojson,9389e0f9-b6ed-43af-94c3-b9cd883b7578,2004,2.016,2.045,1,área calculada difere 1.5% da declarada
+geojson,93f00fa0-c404-4162-a961-cafc7d778acc,2010,1.015,1.082,1,área calculada difere 6.7% da declarada
+geojson,94042077-4c35-4ea8-a2a5-c7c43c416882,2017,7.601,7.497,1,área calculada difere 1.4% da declarada
+geojson,9406d3db-bf87-41ee-8040-483d484ab012,2006,1.951,1.994,1,área calculada difere 2.2% da declarada
+geojson,94a23915-0be6-4f2e-86f6-ceb5525a43ac,2006,11.573,11.467,1,contorno inválido: Self-intersection[-43.5541 -21.7295]
+geojson,96a0879a-6b22-4893-9fb3-41072cad88b3,2006,2.432,2.444,1,contorno inválido: Self-intersection[-43.6155 -21.8459]
+geojson,96ea99d6-cbe3-4119-b96f-687a471cff39,2006,10.47,10.575,1,área calculada difere 1.0% da declarada
+geojson,96f3d3c1-5ed3-4f16-978e-1387fd84eb9b,2024,1.623,1.656,1,área calculada difere 2.0% da declarada
+geojson,97675491-dbc9-490e-89a4-07404681ab70,2006,1.461,1.426,1,área calculada difere 2.4% da declarada
+geojson,981638b2-d9d5-4260-b923-209e686b7e0d,2004,2.313,2.342,1,área calculada difere 1.2% da declarada
+geojson,9816488f-256e-4dae-a0be-3a9120f61b8c,2004,1.741,1.787,1,área calculada difere 2.7% da declarada
+geojson,98b8da8f-274f-49f7-b3a2-fdd2774c0fcd,2004,1.658,1.628,1,área calculada difere 1.8% da declarada
+geojson,990ede86-4d9b-469e-a3e9-89da6832d897,2006,1.861,1.959,1,área calculada difere 5.3% da declarada
+geojson,9a2c545c-a070-4d8c-a6aa-52ed58cab2d2,2004,1.368,1.409,1,área calculada difere 3.0% da declarada
+geojson,9a591a59-0ae8-4c24-90da-e9f3838df0e0,2004,1.706,1.689,1,área calculada difere 1.0% da declarada
+geojson,9a615678-c20f-433d-86f5-6f3ba88077a8,2008,3.116,3.227,1,área calculada difere 3.6% da declarada
+geojson,9ab09a79-58a4-4b64-b4c7-4814cf007f31,2004,4.54,4.434,1,área calculada difere 2.3% da declarada
+geojson,9b171603-e51e-4e1a-bd10-25c548e47ee6,2006,2.355,2.429,1,área calculada difere 3.1% da declarada
+geojson,9b2da45f-1d0c-4f26-9562-62b5ae13525c,2016,2.863,2.958,1,área calculada difere 3.3% da declarada
+geojson,9b58934a-f9ed-41b2-a9f0-5a13fae541a5,2006,2.647,2.806,1,área calculada difere 6.0% da declarada
+geojson,9bfb64b1-1267-4aeb-8a2c-eb0a03eadd87,2006,2.168,2.118,1,área calculada difere 2.3% da declarada
+geojson,9c5b05e5-69ea-4ac7-9c31-581ccde13c10,2004,5.589,5.567,1,contorno inválido: Ring Self-intersection[-43.4791 -21.7287]
+geojson,9cd367d6-5505-47e4-9f20-91b244857a84,2006,2.427,2.325,1,área calculada difere 4.2% da declarada
+geojson,9d8601ad-1e26-4789-af2c-d474cdd20b43,2021,2.606,2.559,1,área calculada difere 1.8% da declarada
+geojson,9dc7b9de-d172-411b-9fc0-bbf566ff3889,2006,3.243,3.126,1,área calculada difere 3.6% da declarada
+geojson,9ddb2572-de3c-4ede-aa6b-9190ae927f7e,2004,1.505,1.512,1,contorno inválido: Self-intersection[-43.6381 -21.7152]
+geojson,9e188bd3-9ec2-48e8-af23-187234023171,2006,4.805,4.915,1,área calculada difere 2.3% da declarada
+geojson,9e1a4f5c-d606-44e9-97fa-d64ddf5885ff,2006,1.94,1.98,1,área calculada difere 2.1% da declarada
+geojson,9e72c131-b66f-4814-9d84-cc71bc5f393d,2004,3.167,3.232,1,área calculada difere 2.1% da declarada
+geojson,9ecc0274-d80f-4cb3-80ae-7a06c500393a,2006,3.403,3.575,1,área calculada difere 5.0% da declarada
+geojson,9ee39e8e-1225-4a17-b410-e2b3fa0a87d4,2006,3.738,3.871,1,área calculada difere 3.6% da declarada
+geojson,9ef85091-cb17-4e4c-bcb0-778cd44ea827,2004,1.224,1.299,1,área calculada difere 6.2% da declarada
+geojson,9f2daafb-a3ad-4bb8-887d-27cde7fb083c,2006,1.07,1.021,1,área calculada difere 4.6% da declarada
+geojson,a089fb64-a4b9-4396-8fc2-d460e7ef1954,2004,3.197,3.279,1,área calculada difere 2.6% da declarada
+geojson,a0fdc9c4-0702-4a3d-a1ca-45234c7b8d9a,2016,3.751,3.761,1,contorno inválido: Self-intersection[-43.6371 -21.6261913043478]
+geojson,a109fa1a-af66-410b-b0dc-167a22a30c8e,2006,4.368,4.204,1,área calculada difere 3.8% da declarada
+geojson,a1200131-16a9-4437-a3d9-45f800932339,2006,4.047,4.235,1,área calculada difere 4.7% da declarada
+geojson,a155382e-e2bd-4de2-ae3d-967a958d15e8,2023,1.491,1.466,1,área calculada difere 1.7% da declarada
+geojson,a159d373-7801-435a-a0aa-34f32fd8bc90,2004,1.957,1.998,1,área calculada difere 2.1% da declarada
+geojson,a1dea380-1e19-4da6-9763-52fac08fb899,2004,1.749,1.809,1,área calculada difere 3.4% da declarada
+geojson,a27e63cb-405e-49b8-a9d1-d004b3556909,2004,1.439,1.472,1,área calculada difere 2.3% da declarada
+geojson,a2f4ed03-3bbd-4163-a795-b411daf09869,2006,1.229,1.178,1,área calculada difere 4.1% da declarada
+geojson,a3083bf0-1b9c-43bb-8efe-db8e28f3f1ee,2006,1.194,1.238,1,área calculada difere 3.6% da declarada
+geojson,a30dac56-1089-4f4a-bec4-14348154fe3f,2004,16.278,16.478,1,área calculada difere 1.2% da declarada
+geojson,a34d6563-2953-4177-94d5-17464f2c1dbf,2004,1.677,1.655,1,área calculada difere 1.3% da declarada
+geojson,a399d627-ab6e-4dad-b292-7fdb1fd0b56f,2016,1.131,1.1,1,área calculada difere 2.7% da declarada
+geojson,a3c95d01-c0b6-4d0f-aaf6-884784142020,2004,1.622,1.575,1,área calculada difere 2.8% da declarada
+geojson,a4527bc0-966a-4e8a-ac8b-a207fddaf28f,2006,2.045,2.067,1,área calculada difere 1.0% da declarada
+geojson,a4aa0726-a4eb-4e43-8276-5e5a031bb864,2006,3.256,3.531,1,área calculada difere 8.4% da declarada
+geojson,a5724724-9423-4257-a442-5dad1d636395,2006,13.082,12.575,1,área calculada difere 3.9% da declarada
+geojson,a5b599de-66ff-439f-9337-3bb57c089ebd,2008,1.484,1.432,1,área calculada difere 3.5% da declarada
+geojson,a63411fb-af63-4ff4-bfa0-fde9f7026eb6,2024,1.656,1.621,1,área calculada difere 2.1% da declarada
+geojson,a64ac447-1c79-4c5e-bd57-4c63cbe6bb52,2006,2.91,2.822,1,área calculada difere 3.0% da declarada
+geojson,a65d533f-f308-4757-88bf-0f556750d5ab,2011,2.181,2.256,1,área calculada difere 3.4% da declarada
+geojson,a67f130a-006e-4d1b-921f-f984d64905a6,2004,1.113,1.06,1,área calculada difere 4.7% da declarada
+geojson,a68a9fdf-7330-4a0f-9b57-40eaba3d7c8e,2016,1.173,1.146,1,área calculada difere 2.3% da declarada
+geojson,a6cf0228-2759-4e7b-9a05-c5b970c0aee6,2021,2.787,2.756,1,área calculada difere 1.1% da declarada
+geojson,a71511d9-c698-44ee-8d23-cb09249997a3,2010,1.259,1.147,1,área calculada difere 8.9% da declarada
+geojson,a75b0219-6f2f-4ec7-a7fd-9d46ad6f0f23,2004,3.518,3.665,1,área calculada difere 4.2% da declarada
+geojson,a82f76c6-5037-423c-adf7-04fcf07cca3a,2019,3.253,3.294,1,área calculada difere 1.3% da declarada
+geojson,a87f5f63-7907-4ef9-bb19-130a953565ca,2004,2.47,2.429,1,área calculada difere 1.7% da declarada
+geojson,a94670a2-a919-46fd-98e7-c03f97550347,2006,1.84,1.717,1,área calculada difere 6.7% da declarada
+geojson,a9f72c0a-ec58-4f9e-899c-e5eb018f781d,2006,1.128,1.145,1,área calculada difere 1.4% da declarada
+geojson,ab2a373f-8c5a-4b82-9747-bcb1a65e5350,2017,2.777,2.728,1,área calculada difere 1.8% da declarada
+geojson,ab9d8fdf-df2b-4dee-88af-9664cc064732,2018,3.328,3.268,1,área calculada difere 1.8% da declarada
+geojson,abd81523-efaa-4e8b-9bb8-2058c78ca456,2006,1.105,1.014,1,área calculada difere 8.3% da declarada
+geojson,abdec0c2-5ac5-4d3e-a5dc-83fba11530ac,2006,1.695,1.66,1,área calculada difere 2.0% da declarada
+geojson,abf81748-4b31-4142-8a5d-de1ddf09e1c6,2006,2.804,2.727,1,área calculada difere 2.8% da declarada
+geojson,ac23920c-8fab-4130-b8c3-f8ea79fb3d14,2008,2.642,2.583,1,área calculada difere 2.2% da declarada
+geojson,ac639996-ea91-4ee3-aec0-d0ed3fca2b4e,2018,2.287,2.367,1,área calculada difere 3.5% da declarada
+geojson,ad7057c6-b3d0-472a-b69b-ba9e0258e7b2,2004,1.125,1.11,1,área calculada difere 1.3% da declarada
+geojson,ad9e9d50-dbac-4bfc-a941-7ef747cb1e84,2006,9.196,9.32,1,área calculada difere 1.4% da declarada
+geojson,adfe4ca2-70ba-42a5-bab8-417ec0b4a23d,2006,3.56,3.641,1,área calculada difere 2.3% da declarada
+geojson,ae098aa4-5dc6-47a0-b878-9c70f2db63d2,2006,3.369,3.279,1,área calculada difere 2.7% da declarada
+geojson,ae44be16-e57f-445a-9402-9278391fe352,2006,1.202,1.157,1,área calculada difere 3.7% da declarada
+geojson,ae7a6ef9-aafe-4101-8193-d64f45cee94c,2006,2.034,2.215,1,área calculada difere 8.9% da declarada
+geojson,aedb2489-2d74-4e14-8c0c-0e055427b777,2008,1.209,1.181,1,área calculada difere 2.3% da declarada
+geojson,af4f887d-b7ab-4bcc-ae73-47873039bf6f,2010,4.102,4.05,1,área calculada difere 1.3% da declarada
+geojson,afa817a6-caeb-420d-8548-1ac5d2c39ea3,2004,1.403,1.471,1,área calculada difere 4.9% da declarada
+geojson,b028c0e7-0394-421b-b5f2-a03e92d86bf3,2018,2.4,2.298,1,área calculada difere 4.2% da declarada
+geojson,b0665b58-f27e-45d7-8742-580e78e0c8e7,2004,1.276,1.215,1,área calculada difere 4.8% da declarada
+geojson,b066a065-cbe4-4582-9ffa-35b7a324bebd,2004,2.205,2.256,1,área calculada difere 2.3% da declarada
+geojson,b0a4a11c-f2b5-4b9d-85d8-62ba61cc4043,2011,1.908,1.932,1,área calculada difere 1.3% da declarada
+geojson,b0af7b4b-f3fe-4b96-b583-42717a502bb1,2004,1.764,1.741,1,área calculada difere 1.3% da declarada
+geojson,b16486f9-76f0-4dd9-a5a5-27889f70b43e,2021,2.761,2.73,1,área calculada difere 1.1% da declarada
+geojson,b2e8fdbe-f94f-4c23-9546-c3e8cecd1cda,2013,4.474,4.492,1,contorno inválido: Self-intersection[-43.5216333333333 -21.6635333333333]
+geojson,b35881a3-3eee-4764-b686-94999cb01200,2006,2.651,2.835,1,área calculada difere 6.9% da declarada
+geojson,b37f431e-8c7d-4fe0-894c-fc869fd3fa63,2006,1.857,1.712,1,área calculada difere 7.8% da declarada
+geojson,b4b29e51-8a07-4ef3-b1fa-5fc23b597d15,2006,4.618,4.727,1,área calculada difere 2.4% da declarada
+geojson,b4b879a6-6b3d-4fa3-ba6d-d51cb8e6a8af,2016,1.255,1.232,1,área calculada difere 1.9% da declarada
+geojson,b50de4c6-445b-4d0f-9d36-454a9cc69ca0,2006,2.339,2.456,1,área calculada difere 5.0% da declarada
+geojson,b513bbed-fd62-4e09-9f6f-a18166da6b77,2004,1.354,1.374,1,área calculada difere 1.5% da declarada
+geojson,b5664220-2344-4f35-8196-f85e2d30d515,2006,1.267,1.157,1,área calculada difere 8.7% da declarada
+geojson,b59b2bf1-66b9-4699-8b34-1f3ec0e088a9,2006,1.707,1.615,1,área calculada difere 5.4% da declarada
+geojson,b6100244-6d7e-44f5-b548-c6973bf0ae30,2018,1.21,1.181,1,área calculada difere 2.5% da declarada
+geojson,b62f2f30-8959-41ee-9002-afa62cca3751,2006,4.307,4.453,1,área calculada difere 3.4% da declarada
+geojson,b68b397f-93b0-48dc-9e08-5c1eedb6fb43,2016,5.342,5.419,1,área calculada difere 1.4% da declarada
+geojson,b697af32-e657-4815-9923-da1012023ed6,2006,3.864,3.768,1,área calculada difere 2.5% da declarada
+geojson,b6badd8b-8736-47a2-9a74-70ca87fad77f,2008,2.145,2.189,1,área calculada difere 2.0% da declarada
+geojson,b6e323b6-50cd-482d-9065-966d72c1d246,2004,1.195,1.156,1,área calculada difere 3.2% da declarada
+geojson,b7933beb-fd5b-498e-ba5b-b16f9e1d819c,2006,3.062,2.963,1,área calculada difere 3.2% da declarada
+geojson,b79b682c-25f5-4fee-89a2-25046fdba670,2006,1.632,1.632,1,contorno inválido: Self-intersection[-43.5255 -21.7793]
+geojson,b7afa3b6-2125-47dd-ad6a-3c11f76c5509,2004,5.447,5.335,1,área calculada difere 2.0% da declarada
+geojson,b7d340d1-aa98-4dcc-b895-e2b629bf2fdd,2006,1.493,1.626,1,área calculada difere 8.9% da declarada
+geojson,b81c9f47-5c1a-4def-aba5-6a8a07c18efd,2006,1.345,1.329,1,área calculada difere 1.2% da declarada
+geojson,b83cc3a1-fbb3-4c8f-b995-7d4760ed45fb,2006,9.719,9.47,1,área calculada difere 2.6% da declarada
+geojson,b93b792e-834a-46b1-913c-e4419c98ba1d,2006,5.622,5.554,1,área calculada difere 1.2% da declarada
+geojson,b965237b-0ef6-4478-957b-668ddb3aa556,2006,5.305,5.173,1,área calculada difere 2.5% da declarada
+geojson,b9f3debd-4deb-4d0f-afef-f4af27490207,2020,1.295,1.424,1,área calculada difere 9.9% da declarada
+geojson,ba1f52a7-c0e6-47fe-bfe0-6740b0be2637,2006,4.064,4.023,1,área calculada difere 1.0% da declarada
+geojson,ba7c8f7e-144f-4aa5-a253-98511113b8f8,2010,1.583,1.557,1,área calculada difere 1.6% da declarada
+geojson,ba88c329-e00a-41d5-9bd1-f94e85817afa,2004,10.297,10.163,1,área calculada difere 1.3% da declarada
+geojson,baeff7f5-800b-4511-8ac4-ec0c5e5ced01,2018,2.258,2.306,1,área calculada difere 2.1% da declarada
+geojson,bba5dde7-0df9-439a-9ae7-7df30c71645b,2006,3.114,2.94,1,área calculada difere 5.6% da declarada
+geojson,bbc8f710-369c-4976-802d-db4ab2faedde,2004,25.621,25.793,1,contorno inválido: Self-intersection[-43.6404 -21.6554]
+geojson,bc8b8734-fe9d-412d-9b96-919bbdab4c23,2006,6.305,6.33,1,contorno inválido: Self-intersection[-43.4222 -21.8372]
+geojson,bd5806d6-0052-4c58-ba02-40102f5321f9,2008,1.291,1.313,1,área calculada difere 1.7% da declarada
+geojson,bd59b99b-9da8-4560-902c-a4784da33b1d,2006,1.235,1.265,1,área calculada difere 2.4% da declarada
+geojson,bdb1f965-9454-43e7-acce-14ca08e3d58d,2006,3.16,3.206,1,área calculada difere 1.5% da declarada
+geojson,be0a83cf-e032-4625-81dd-a192c32fee63,2004,7.119,7.109,1,contorno inválido: Self-intersection[-43.4072846153846 -21.8343923076923]
+geojson,bf42a16b-dbf9-4958-9b37-be25e5f2abe9,2008,1.729,1.777,1,área calculada difere 2.8% da declarada
+geojson,bf782357-0cd2-4f6a-947f-2e1cfd3ed789,2004,1.043,1.053,1,contorno inválido: Self-intersection[-43.5574 -21.8049]
+geojson,bf787271-e0f4-489a-a5b3-afcc1ffdc271,2006,1.128,1.105,1,área calculada difere 2.0% da declarada
+geojson,bfe1d255-3763-4d30-a4c7-f12b4862b13a,2004,2.209,2.244,1,área calculada difere 1.6% da declarada
+geojson,c03e3fad-e056-4a00-9426-3220d39c09f6,2006,1.982,2.01,1,área calculada difere 1.4% da declarada
+geojson,c0487fdd-7c02-4ba7-93c2-51ef72e355db,2017,3.291,3.256,1,área calculada difere 1.1% da declarada
+geojson,c0aa7be0-4021-4b90-82f7-b94502d245b7,2006,1.98,2.033,1,área calculada difere 2.7% da declarada
+geojson,c135de1b-2618-46ca-bb78-a1c1fb399a74,2006,1.561,1.643,1,área calculada difere 5.3% da declarada
+geojson,c169bd9d-2d2a-4e2a-b7cd-7c6e3ebc8d96,2008,1.645,1.718,1,área calculada difere 4.4% da declarada
+geojson,c182c4fe-73bc-44ba-89ec-b144518199bf,2006,4.292,4.241,1,área calculada difere 1.2% da declarada
+geojson,c1a6038a-9477-467b-9d70-17348f9405c1,2010,1.902,1.948,1,área calculada difere 2.4% da declarada
+geojson,c1fa7a71-8a95-4ed8-a9be-7b220c9b8748,2008,3.055,3.007,1,área calculada difere 1.6% da declarada
+geojson,c277bc70-76f7-4408-92c2-a72940042b48,2008,1.32,1.414,1,área calculada difere 7.2% da declarada
+geojson,c334fb7a-fb6f-4263-8514-6dd8a223394e,2004,1.187,1.03,1,área calculada difere 13.3% da declarada
+geojson,c34b6406-d18e-4607-a6de-e5e94c9fb7cc,2018,1.004,1.043,1,área calculada difere 3.9% da declarada
+geojson,c39c35da-1f43-4a08-a49c-8797f50ae0f7,2004,1.004,1.031,1,área calculada difere 2.6% da declarada
+geojson,c3dd52b6-a014-48c4-b1d5-b9777f283f1f,2010,1.504,1.592,1,área calculada difere 5.8% da declarada
+geojson,c4532d69-60aa-4a8d-8798-c2024008ef23,2011,2.038,2.01,1,área calculada difere 1.4% da declarada
+geojson,c50e657e-586b-4d4b-9b7c-1b13cd5204be,2006,2.135,2.033,1,área calculada difere 4.8% da declarada
+geojson,c51465f6-bdde-46f4-a3f2-901bb0a33b8a,2006,1.375,1.318,1,área calculada difere 4.2% da declarada
+geojson,c646b435-566a-4113-95ef-4dd0277f6de7,2004,4.062,3.965,1,área calculada difere 2.4% da declarada
+geojson,c652aab1-84da-466f-a8cf-b65484a13c15,2018,5.077,5.02,1,área calculada difere 1.1% da declarada
+geojson,c67b61c1-187a-4f23-ac76-a2008c20a49c,2008,1.421,1.502,1,área calculada difere 5.7% da declarada
+geojson,c69891b8-7778-4e40-b1fb-5262563737e7,2008,1.44,1.387,1,área calculada difere 3.7% da declarada
+geojson,c6f38581-d8ef-47a5-9ab2-59665a62501f,2017,2.54,2.436,1,área calculada difere 4.1% da declarada
+geojson,c80b41fa-08bf-49ec-aabc-dd9e06758f27,2006,5.266,5.375,1,área calculada difere 2.1% da declarada
+geojson,c84db8b4-db0a-4354-a701-6965cf6b9e8e,2006,1.742,1.6,1,área calculada difere 8.2% da declarada
+geojson,c8d9d0cb-e811-487c-8dab-1dc54585e1b4,2004,2.058,2.049,1,contorno inválido: Self-intersection[-43.4869 -21.8347]
+geojson,c8dbe259-8734-472f-b216-94ad885e8037,2006,15.144,14.918,1,área calculada difere 1.5% da declarada
+geojson,c947c901-2e2b-449f-a283-054fe2c241b6,2008,1.436,1.46,1,área calculada difere 1.7% da declarada
+geojson,c9a3463a-5560-478c-afde-905cb1b4c026,2006,2.803,2.525,1,área calculada difere 9.9% da declarada
+geojson,ca15aa7d-ee15-442b-a6b1-6279c973f266,2004,1.059,1.124,1,área calculada difere 6.1% da declarada
+geojson,caea833c-7aba-47fc-a528-c0707ae7f799,2006,3.149,3.016,1,área calculada difere 4.2% da declarada
+geojson,caf675bc-cf2a-410f-bcfc-f37556d88070,2017,1.51,1.425,1,área calculada difere 5.6% da declarada
+geojson,cb2dcd6e-80e8-4af8-9047-4aac571bd445,2006,12.97,13.216,1,área calculada difere 1.9% da declarada
+geojson,cce657dd-9db5-402e-935a-8a4bf04470bc,2024,1.247,1.312,1,área calculada difere 5.2% da declarada
+geojson,cd17e119-a5f7-42f0-ba5b-745a6184fc11,2004,3.063,3.004,1,área calculada difere 1.9% da declarada
+geojson,cd209e4e-92e4-48a4-84cd-cfead2424f91,2013,1.956,1.827,1,área calculada difere 6.6% da declarada
+geojson,cd26cbd7-fa88-4ffe-9e6f-c5835056d759,2004,12.994,13.189,1,área calculada difere 1.5% da declarada
+geojson,ce29b4df-aab2-40d7-9269-12516958b08d,2006,1.507,1.488,1,área calculada difere 1.3% da declarada
+geojson,ce427378-b829-4bae-816b-ba2e80f3128f,2008,3.416,3.43,1,contorno inválido: Self-intersection[-43.4503 -21.5297]
+geojson,ce872347-8a59-4b23-b344-bda6aa1be527,2004,1.171,1.106,1,área calculada difere 5.5% da declarada
+geojson,ced40e22-b745-4843-ae8c-8f6fadebebf5,2018,1.745,1.718,1,área calculada difere 1.5% da declarada
+geojson,cf7ea8a3-9684-4bee-8b05-7ffc45ad9278,2006,5.256,5.357,1,área calculada difere 1.9% da declarada
+geojson,cf8b44e9-0379-4fce-a880-290e10eb85ce,2004,23.964,24.154,1,contorno inválido: Self-intersection[-43.2412 -21.7594]
+geojson,cfa404e9-8468-4f4f-885e-4c9877b8fc86,2006,1.24,1.37,1,área calculada difere 10.5% da declarada
+geojson,d03a163c-c8cc-4f98-962b-b75eeaffd263,2006,1.864,1.857,1,contorno inválido: Self-intersection[-43.5672 -21.6494]
+geojson,d11710a4-ed5f-443f-9701-5e4208a005c0,2006,1.261,1.236,1,área calculada difere 1.9% da declarada
+geojson,d1543c07-14bb-49a3-870d-7cd6bee0e8fa,2006,1.785,1.682,1,área calculada difere 5.8% da declarada
+geojson,d182ae60-1978-4ca1-a85d-a73377d17484,2006,1.259,1.351,1,área calculada difere 7.3% da declarada
+geojson,d1a79590-b1ae-4715-a79b-3f49e46ff69d,2006,1.58,1.501,1,área calculada difere 5.0% da declarada
+geojson,d20f30cb-1e19-4439-94db-ad3f6e8b8fe4,2004,2.784,2.88,1,área calculada difere 3.5% da declarada
+geojson,d257effa-982f-45d2-9cb0-34bf37bd108a,2006,3.283,3.169,1,área calculada difere 3.5% da declarada
+geojson,d2645a93-0974-4a74-91b5-801373cf7f14,2010,1.198,1.248,1,área calculada difere 4.2% da declarada
+geojson,d29535ce-39eb-4a8b-b2ee-01137a66dfd3,2008,1.063,1.065,1,contorno inválido: Self-intersection[-43.4562 -21.7217]
+geojson,d2c34592-93a1-4b83-90c3-17f10116ee9b,2011,1.094,1.192,1,área calculada difere 8.9% da declarada
+geojson,d304e7bf-bc62-4daa-9ea9-6d4743ce6c05,2006,2.731,2.556,1,área calculada difere 6.4% da declarada
+geojson,d326ab2d-c157-4c30-9464-e102a2831fdf,2004,1.187,1.255,1,área calculada difere 5.8% da declarada
+geojson,d3456423-8545-437a-a167-f9c1188986f3,2006,1.039,0.996,1,área calculada difere 4.1% da declarada
+geojson,d45dc918-1aa1-48a4-8e1b-b81f9671218d,2008,5.038,5.274,1,área calculada difere 4.7% da declarada
+geojson,d4b4cb3a-e93b-4b33-8027-0e54492b8106,2006,5.183,5.324,1,área calculada difere 2.7% da declarada
+geojson,d4d2f53f-dd70-4c85-ba71-42929bb94865,2004,1.087,1.106,1,área calculada difere 1.7% da declarada
+geojson,d500cb25-3439-4e8f-a448-2b07fc73bb02,2004,2.508,2.378,1,área calculada difere 5.2% da declarada
+geojson,d57d0b6f-1c24-4fc1-a536-21fdb1136ab8,2006,3.347,3.303,1,área calculada difere 1.3% da declarada
+geojson,d5d01d01-4260-4ea6-8061-7865becb074f,2006,2.512,2.588,1,área calculada difere 3.0% da declarada
+geojson,d6e4b1a1-cc02-4453-afc3-ec521a85e8df,2006,1.512,1.54,1,área calculada difere 1.8% da declarada
+geojson,d70ca40c-d305-4040-9e5f-70aa744c4de1,2008,1.255,1.185,1,área calculada difere 5.6% da declarada
+geojson,d7d573d6-bd9c-4738-a2b2-e6b3de406106,2010,10.507,10.365,1,área calculada difere 1.4% da declarada
+geojson,d82f1816-2122-4167-aa8e-54828546a725,2013,4.293,4.462,1,área calculada difere 3.9% da declarada
+geojson,d8e63051-37cb-4362-b548-be4d0ee11da5,2006,2.685,2.595,1,área calculada difere 3.4% da declarada
+geojson,d92989b8-376f-4779-acb2-a673c1f6d8cc,2010,1.737,1.829,1,área calculada difere 5.3% da declarada
+geojson,d9399158-80a1-4e87-93bb-a273a4f2a845,2017,3.389,3.271,1,área calculada difere 3.5% da declarada
+geojson,da47ed22-9f14-4678-bbb4-82a7e845fe11,2004,1.188,1.238,1,área calculada difere 4.2% da declarada
+geojson,db118c2c-af7a-4cdf-a015-1414ec1db183,2008,3.617,3.706,1,área calculada difere 2.5% da declarada
+geojson,db57e133-2e63-465b-b811-7b15e1c691ee,2006,2.104,2.155,1,área calculada difere 2.4% da declarada
+geojson,db5acb16-ccad-4ceb-b512-43655463a18a,2010,2.145,2.092,1,área calculada difere 2.5% da declarada
+geojson,dbb15665-b7fc-418f-b851-3c02efd0676d,2006,4.92,4.873,1,contorno inválido: Self-intersection[-43.4799 -21.7644]
+geojson,dc073669-8f9e-4baf-8fb1-ddac47d0aac7,2006,1.11,1.076,1,área calculada difere 3.0% da declarada
+geojson,dc4312cd-2c5c-4159-b779-305d1cb2465f,2008,1.782,1.763,1,área calculada difere 1.1% da declarada
+geojson,dc58644e-3854-418c-b154-13cd7ee64178,2017,1.74,1.667,1,área calculada difere 4.2% da declarada
+geojson,dcadb9eb-66e4-41d8-a74a-4b1259c8ce14,2024,8.325,8.479,1,área calculada difere 1.9% da declarada
+geojson,dcde69cc-0201-4f40-8305-cdac780bd96a,2004,1.344,1.42,1,área calculada difere 5.7% da declarada
+geojson,dd355239-d820-4d8f-88f5-757650b650ee,2010,1.019,1.059,1,área calculada difere 3.9% da declarada
+geojson,dd77b105-072d-4065-b843-00cd207de842,2010,4.518,4.698,1,área calculada difere 4.0% da declarada
+geojson,dd7a8717-ab49-411a-9bd6-b99ee121325d,2016,2.129,2.065,1,área calculada difere 3.0% da declarada
+geojson,ddbec9f7-1e2b-4306-9dbf-203639ee3a17,2010,1.696,1.816,1,área calculada difere 7.1% da declarada
+geojson,df1e7bb2-b09e-4384-ac0e-e441bddcbbb2,2006,4.287,4.321,1,contorno inválido: Self-intersection[-43.6404 -21.6554]
+geojson,df20a17e-d5c4-498b-8397-41a685ac6d95,2025,2.157,2.118,1,área calculada difere 1.8% da declarada
+geojson,df50e149-f7a9-403d-be3c-80949478ce80,2004,5.049,4.963,1,área calculada difere 1.7% da declarada
+geojson,dfcbbf47-6683-48bf-a62f-237951b71a1d,2023,1.032,1.013,1,área calculada difere 1.9% da declarada
+geojson,e00043cd-b32f-40ce-a6e9-3d3711677407,2006,5.611,5.711,1,área calculada difere 1.8% da declarada
+geojson,e1b16822-ca9d-4d1a-9962-6ff65cda90ef,2006,1.632,1.597,1,área calculada difere 2.2% da declarada
+geojson,e1c00fc6-2014-4f9d-92bf-10eb6bb1aa4e,2004,2.463,2.544,1,área calculada difere 3.3% da declarada
+geojson,e1d2d271-2fe7-44bb-9f2c-b612906831fe,2016,2.898,2.764,1,área calculada difere 4.6% da declarada
+geojson,e1dd3fdd-efef-400c-a661-faef05a2e100,2004,1.092,1.07,1,área calculada difere 2.0% da declarada
+geojson,e2c24f4b-c62b-415b-9154-978910bd4ce7,2020,1.937,1.9,1,área calculada difere 1.9% da declarada
+geojson,e3bc75f6-177a-4dad-97bf-28ba5c3fbcd9,2013,1.939,1.865,1,área calculada difere 3.8% da declarada
+geojson,e3e9780b-910d-4080-9e85-742b56f7faf9,2004,1.618,1.628,1,contorno inválido: Self-intersection[-43.6542 -21.6229]
+geojson,e4a5a689-400f-45fd-8f9a-1418aa3cb6ae,2011,1.355,1.34,1,área calculada difere 1.0% da declarada
+geojson,e4e9d8b7-7e7e-4445-8480-dc63541f5b7a,2018,1.633,1.582,1,área calculada difere 3.1% da declarada
+geojson,e50d59bf-9e2f-4596-b23e-e6d357567e43,2006,5.026,5.005,1,contorno inválido: Self-intersection[-43.2298 -21.7669]
+geojson,e544244e-33fe-4743-a1b6-23fc43da8e97,2004,1.152,1.134,1,área calculada difere 1.6% da declarada
+geojson,e56e1957-ba71-4f37-9bdc-7b1d2884339a,2006,15.179,14.957,1,área calculada difere 1.5% da declarada
+geojson,e58da9ef-4248-445c-b01e-23a3ba21bab8,2017,2.734,2.65,1,área calculada difere 3.0% da declarada
+geojson,e598cb35-326c-4fe9-abb5-1980783efd6e,2006,2.2,2.353,1,área calculada difere 7.0% da declarada
+geojson,e68caf2e-ebca-4e36-ae59-56c0b21b6132,2006,1.948,2.055,1,área calculada difere 5.5% da declarada
+geojson,e6befe52-d328-4367-b0cb-64ae863825ca,2006,1.242,1.192,1,área calculada difere 4.0% da declarada
+geojson,e6db49e4-6e9b-45fc-ac37-f0ed039c91fa,2006,4.3,4.422,1,área calculada difere 2.9% da declarada
+geojson,e75c540e-ab7d-4de9-8dcf-1a6c262d7787,2004,1.097,1.122,1,área calculada difere 2.3% da declarada
+geojson,e7ae70b3-f8a6-44c2-9a72-e75bafb30969,2018,4.663,4.461,1,área calculada difere 4.3% da declarada
+geojson,e854382e-4d03-41ae-9556-8f046d593249,2023,1.432,1.453,1,área calculada difere 1.4% da declarada
+geojson,e911077e-ba85-49bd-81a3-90ddf6dfbab1,2006,1.639,1.696,1,área calculada difere 3.5% da declarada
+geojson,e9969afa-086f-4134-b935-5ec9f0a5f05e,2006,1.156,1.099,1,área calculada difere 4.9% da declarada
+geojson,ea5f1b2b-f1ec-4f82-90d9-73e2c5a6cbff,2006,2.394,2.308,1,área calculada difere 3.6% da declarada
+geojson,ea6096be-00be-46c7-b3f1-7fa0279842a0,2010,7.021,7.1,1,área calculada difere 1.1% da declarada
+geojson,eaec8cc9-b726-44be-af73-904d4e3c5552,2017,1.256,1.283,1,área calculada difere 2.1% da declarada
+geojson,eb4b9f4f-5e92-4dd2-9df1-a81865ec2d8f,2004,2.214,2.188,1,área calculada difere 1.2% da declarada
+geojson,eb5562f0-8dbe-4c89-bf74-22d16e54e00b,2013,2.099,2.039,1,área calculada difere 2.9% da declarada
+geojson,ebb26e75-f05c-4c29-8dce-bb65cd5e62ec,2004,1.171,1.151,1,área calculada difere 1.7% da declarada
+geojson,ec8df1a8-1935-4579-839f-4d81630f24e0,2006,2.161,2.137,1,área calculada difere 1.1% da declarada
+geojson,ee28fb12-bdea-4676-a8f2-1e7005cf3822,2004,4.045,4.088,1,área calculada difere 1.1% da declarada
+geojson,eed3b909-2173-416f-8cbc-9702f54a2166,2006,3.491,3.441,1,área calculada difere 1.4% da declarada
+geojson,ef13a11c-e773-42b9-8d17-8ed218bb47be,2006,1.179,1.151,1,área calculada difere 2.4% da declarada
+geojson,ef6dd973-62bb-4ab1-8873-60f9ea3ff054,2004,1.676,1.706,1,área calculada difere 1.8% da declarada
+geojson,f0ae03e8-6f83-4dbc-892c-176946cc5dbd,2024,1.683,1.638,1,área calculada difere 2.7% da declarada
+geojson,f1545f7f-7d77-40ad-89ef-907005d4e45d,2006,6.368,6.375,1,contorno inválido: Self-intersection[-43.5761 -21.8511]
+geojson,f1b84189-2762-432d-b1d5-298684bcaa27,2006,5.718,5.621,1,área calculada difere 1.7% da declarada
+geojson,f1ff43a6-a3c3-479a-b6a4-b9559e8e73ce,2006,2.024,2.108,1,área calculada difere 4.2% da declarada
+geojson,f23e3c00-9673-442e-a8b6-3829fe58b4f0,2006,1.903,1.966,1,área calculada difere 3.3% da declarada
+geojson,f2a9d17a-5bf3-40f7-a852-6a22a302f7cb,2024,1.17,1.191,1,área calculada difere 1.8% da declarada
+geojson,f31076f4-7005-407d-a67f-51ea6c5086f3,2006,2.264,2.233,1,área calculada difere 1.4% da declarada
+geojson,f336520f-6576-43c7-876a-884545556de1,2016,2.046,1.941,1,área calculada difere 5.1% da declarada
+geojson,f353b467-16c4-4d1b-9b99-f80a79a0ffa6,2013,1.937,2.014,1,área calculada difere 4.0% da declarada
+geojson,f35a3ddc-7330-4bad-b384-993ab4cc5928,2006,2.092,2.113,1,área calculada difere 1.0% da declarada
+geojson,f44217d1-b6b3-4dce-8561-266463791be7,2006,3.243,3.307,1,área calculada difere 2.0% da declarada
+geojson,f47ca111-a18d-4c88-a677-98d4cdb6c247,2006,1.083,1.036,1,área calculada difere 4.3% da declarada
+geojson,f4c70683-95f6-45a2-97de-8debc6a457f3,2006,2.232,2.315,1,área calculada difere 3.7% da declarada
+geojson,f52226c0-19d0-484a-9ded-6daf4c51fc94,2016,1.263,1.235,1,área calculada difere 2.2% da declarada
+geojson,f58dee2a-4e23-40bb-ba6c-269d6281da94,2004,7.152,7.302,1,área calculada difere 2.1% da declarada
+geojson,f624eae9-5783-4e9c-831f-58e441d2b64d,2025,1.418,1.358,1,área calculada difere 4.3% da declarada
+geojson,f69bb481-eb1c-4cee-a483-484ced3752c9,2004,2.642,2.586,1,área calculada difere 2.1% da declarada
+geojson,f6b6b14e-e01b-45dc-b991-eb02963439e2,2006,3.212,3.146,1,área calculada difere 2.1% da declarada
+geojson,f6e4aed2-cdef-4da1-88e8-6ff5b1b7eb35,2006,2.467,2.52,1,área calculada difere 2.2% da declarada
+geojson,f759a3ae-9270-435e-8220-cdd90ce62196,2006,1.087,1.067,1,área calculada difere 1.9% da declarada
+geojson,f89a3767-f4e1-470e-b72f-74eb03fcb9e1,2010,4.423,4.421,1,contorno inválido: Self-intersection[-43.6038 -21.7496]
+geojson,f8c4995c-3dd4-420b-ac77-6b1ff266fa69,2018,1.623,1.568,1,área calculada difere 3.4% da declarada
+geojson,f8c9e56c-451b-4925-a3e5-2f6b52cd7865,2006,3.516,3.562,1,área calculada difere 1.3% da declarada
+geojson,f9b85fd2-12db-4d42-884c-277a0accc1e5,2013,2.63,2.616,1,contorno inválido: Self-intersection[-43.5287 -21.8064]
+geojson,f9e9a3bf-c772-4444-afde-c7e9559f9713,2006,1.466,1.385,1,área calculada difere 5.5% da declarada
+geojson,fa085d63-3ab6-4413-830c-6ac1129e68d7,2006,1.019,1.037,1,área calculada difere 1.7% da declarada
+geojson,fa760e11-6e7e-48d9-bb5b-a1d06089f7d4,2004,1.181,1.163,1,área calculada difere 1.6% da declarada
+geojson,fac57e36-9ef4-4fdc-8bdd-27dbe182fe85,2004,4.456,4.539,1,área calculada difere 1.9% da declarada
+geojson,fb267047-a3f9-456f-b0d7-acb7616bae6c,2004,2.808,2.737,1,área calculada difere 2.5% da declarada
+geojson,fb978097-6b5f-4490-a44a-18aca6d41b3e,2004,1.854,1.743,1,área calculada difere 6.0% da declarada
+geojson,fbc464b1-4986-4fe9-8aca-c653d94bdf42,2006,2.261,2.303,1,área calculada difere 1.8% da declarada
+geojson,fc0b9069-3968-42e6-befa-1787aa88693b,2016,1.386,1.448,1,área calculada difere 4.5% da declarada
+geojson,fc4a1cf5-253d-4bc1-a5b8-22a8a7623251,2008,1.509,1.527,1,área calculada difere 1.2% da declarada
+geojson,fc549c15-a4fa-4e88-bde7-c09f617b60a5,2006,1.724,1.696,1,área calculada difere 1.6% da declarada
+geojson,fc578577-986d-4d07-92da-48e7fafb9b56,2008,3.391,3.438,1,área calculada difere 1.4% da declarada
+geojson,fcbe8d22-4a49-464a-81b6-c8bf57a41805,2008,3.738,3.59,1,área calculada difere 4.0% da declarada
+geojson,fce96c0c-08a3-4ae0-a3aa-d8b27764f8cb,2019,4.005,4.05,1,área calculada difere 1.1% da declarada
+geojson,fd055c33-51b8-4feb-9f76-a63691057a84,2006,2.887,3.025,1,área calculada difere 4.8% da declarada
+geojson,fd060aa6-edea-4672-8247-1a0af0dba999,2008,1.064,1.146,1,área calculada difere 7.7% da declarada
+geojson,fd452792-2033-49d9-8a25-26c89bf2bd63,2006,9.744,9.873,1,área calculada difere 1.3% da declarada
+geojson,fd77be61-329d-4a03-8975-fceaa8892a40,2016,2.553,2.624,1,área calculada difere 2.8% da declarada
+geojson,fdda1fd1-b75e-421f-9ec1-e8f91282e312,2024,1.227,1.118,1,área calculada difere 8.9% da declarada
+geojson,ff570f09-0f50-4eed-8428-764146f9bd57,2004,1.541,1.517,1,área calculada difere 1.5% da declarada
+geojson,ff6abefa-d7e8-483a-86d9-a6a5b6d13f60,2010,2.618,2.511,1,área calculada difere 4.1% da declarada
+geojson,ffc73510-36d0-4d90-859e-ca250a96ce1a,2006,2.303,2.127,1,área calculada difere 7.7% da declarada
